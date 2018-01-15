@@ -87,6 +87,6 @@ Một tarball (thường là các file .tar , .tar.gz , .tgz , .tar.bz2 , .tbz2 
 
 Trên đây là một số cách để cài đặt và gỡ một gói phần mềm trên Ubuntu. Nếu bạn có thắc mắc hay góp ý gì, vui lòng để lại dưới phần bình luận.
 
-<div class="article-content clearfix">Xin chào và hẹn gặp lại bạn ở [bài viết sau](https://completejavascript.com/huong-dan-cac-cau-lenh-git-co-ban/) trong series [Blog lập trình](https://completejavascript.com/category/blog/). Thân ái,</div>
+Xin chào và hẹn gặp lại bạn ở [bài viết sau](https://completejavascript.com/huong-dan-cac-cau-lenh-git-co-ban/) trong series [Blog lập trình](https://completejavascript.com/category/blog/). Thân ái,
 
 **Bản gốc:** [Blog Complete JavaScript](https://completejavascript.com/cach-cai-dat-va-go-mot-goi-phan-mem-tren-ubuntu/)

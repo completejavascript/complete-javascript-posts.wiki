@@ -52,7 +52,9 @@ Tiếp theo ví dụ trên, nếu tôi huỷ đăng ký sự kiện _click_ tr�
 
 Bình thường để đăng ký sự kiện cho nhiều node bạn có thể sử dụng phương thức _**addEventListener**_ cho mỗi node. Tuy nhiên, thực tế bạn có thể chỉ cần sử dụng phương thức trên 1 lần và sử dụng thuộc tính target của [đối tượng](https://completejavascript.com/javascript-object-last-but-not-least/) event để phân biệt node được gọi. Hãy xem ví dụ sau:
 
-<pre class="lang:default decode:true"><button>A</button>
+```html
+<pre class="lang:default decode:true">
+<button>A</button>
 <button>B</button>
 <button>C</button>
 <p> Hello </p>
@@ -64,6 +66,7 @@ Bình thường để đăng ký sự kiện cho nhiều node bạn có thể s�
      console.log("Paragraph clicked", event.target.textContent);
  });
 </script></pre>
+```
 
 Trong ví dụ trên, tôi chỉ cần gọi phương thức _**addEventListener**_ một lần. Sau đó, tôi chỉ cần sử dụng _event.target.nodeName_ để biết được node nào thật sự được _click_.
 

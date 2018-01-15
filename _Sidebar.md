@@ -25,4 +25,17 @@
   * [JavaScript Tint Color](https://github.com/completejavascript/complete-javascript-posts/wiki/JavaScript-Tint-Color)
   * [JavaScript Web Worker](https://github.com/completejavascript/complete-javascript-posts/wiki/JavaScript-Web-Worker)
 
+* Lập trình cơ bản
+  * [Những ngôn ngữ lập trình nên học năm 2017](https://completejavascript.com/nhung-ngon-ngu-lap-trinh-nen-hoc-nam-2017/)
+  * [Danh ngôn lập trình JavaScript – Phần 1](https://completejavascript.com/danh-ngon-lap-trinh-javascript-phan-1/)
+  * [Phân biệt coder, programmer, developer và software engineer](https://completejavascript.com/phan-biet-coder-programmer-developer-va-software-engineer/)
+  * [Phân biệt các loại hacker – black hat, grey hat và white hat](https://completejavascript.com/phan-biet-cac-loai-hacker-black-hat-grey-hat-va-white-hat/)
+  * [Top 5 Framework JavaScript mới nhất cho phát triển web và app](https://completejavascript.com/top-5-framework-javascript-moi-nhat-cho-phat-trien-web-va-app/)
+  * [Hướng dẫn các câu lệnh Git cơ bản](https://completejavascript.com/huong-dan-cac-cau-lenh-git-co-ban/)
+  * [Phân biệt var và let trong JavaScript](https://completejavascript.com/phan-biet-var-va-let-trong-javascript/)
+
+* Thủ thuật máy tính
+  * [Các câu lệnh thường dùng trên Ubuntu – Linux](https://github.com/completejavascript/complete-javascript-posts/wiki/Ubuntu-commands)
+  * [Cách cài đặt và gỡ một gói phần mềm trên Ubuntu](https://github.com/completejavascript/complete-javascript-posts/wiki/Ubuntu-installing-and-removing)
+
 * [Sitemap](https://github.com/completejavascript/complete-javascript-posts/wiki/Sitemap)

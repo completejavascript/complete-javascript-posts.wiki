@@ -73,14 +73,14 @@ Một tarball (thường là các file .tar , .tar.gz , .tgz , .tar.bz2 , .tbz2 
 *   -v cho “verbose”, để chúng ta có thể thấy danh sách các file đang bung
 *   -f để lệnh cho tar rằng chúng ta đang làm việc với một file
 
-*** Configure:**
+* **Configure:**
 
 *   Mở terminal lên, dùng lệnh cd để di chuyển tới nơi đã bung file ở bước trước
 *   gõ _**./configure**_ : mục đích là để kiểm tra xem hệ thống có đầy đủ các phần mềm để cài đặt chưa, nếu thiếu thì ta phải cài đặt các phần mềm đó trước
 *   gõ _**make **_: chờ cho tới khi hoàn thành rồi đến bước tiếp theo
 *   gõ _**sudo ****make install**_ : đợi cho tới khi kết thúc là hoàn thành cài đặt.
 
-*** Để gỡ phần mềm: **
+* **Để gỡ phần mềm:**
 
 *   dùng lệnh cd di chuyển tới thư mục chứa file nguồn của phần mềm vừa bung ra.
 *   gõ _**make uninstall**_

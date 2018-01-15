@@ -21,4 +21,8 @@
   * [JavaScript Event](https://github.com/completejavascript/complete-javascript-posts/wiki/JavaScript-Event)
   * [JavaScript XMLHttpRequest](https://github.com/completejavascript/complete-javascript-posts/wiki/JavaScript-XMLHttpRequest)
 
+* [JavaScript nâng cao](https://github.com/completejavascript/complete-javascript-posts/wiki/JavaScript-n%C3%A2ng-cao)
+  * [JavaScript Tint Color](https://github.com/completejavascript/complete-javascript-posts/wiki/JavaScript-Tint-Color)
+  * [JavaScript Web Worker](https://github.com/completejavascript/complete-javascript-posts/wiki/JavaScript-Web-Worker)
+
 * [Sitemap](https://github.com/completejavascript/complete-javascript-posts/wiki/Sitemap)

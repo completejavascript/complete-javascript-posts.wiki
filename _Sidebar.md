@@ -34,8 +34,8 @@
   * [Hướng dẫn các câu lệnh Git cơ bản](https://completejavascript.com/huong-dan-cac-cau-lenh-git-co-ban/)
   * [Phân biệt var và let trong JavaScript](https://completejavascript.com/phan-biet-var-va-let-trong-javascript/)
 
-* Thủ thuật máy tính
-  * [Các câu lệnh thường dùng trên Ubuntu – Linux](https://github.com/completejavascript/complete-javascript-posts/wiki/Ubuntu-commands)
-  * [Cách cài đặt và gỡ một gói phần mềm trên Ubuntu](https://github.com/completejavascript/complete-javascript-posts/wiki/Ubuntu-installing-and-removing)
+* [Thủ thuật máy tính](https://github.com/completejavascript/complete-javascript-posts/wiki/Th%E1%BB%A7-thu%E1%BA%ADt-m%C3%A1y-t%C3%ADnh)
+  * [Ubuntu commands](https://github.com/completejavascript/complete-javascript-posts/wiki/Ubuntu-commands)
+  * [Ubuntu installing and removing](https://github.com/completejavascript/complete-javascript-posts/wiki/Ubuntu-installing-and-removing)
 
 * [Sitemap](https://github.com/completejavascript/complete-javascript-posts/wiki/Sitemap)

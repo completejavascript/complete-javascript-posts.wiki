@@ -216,3 +216,5 @@ Thân ái,
  	<li><a href="https://www.javascript.com/learn/javascript/">https://www.javascript.com/learn/javascript/</a></li>
  	<li><a href="https://www.w3schools.com/js/">https://www.w3schools.com/js/</a></li>
 </ul>
+
+**Bản gốc:** [Blog Complete JavaScript](https://completejavascript.com/values-types-va-operators-trong-javascript-phan-2/)

@@ -59,7 +59,7 @@ trỏ đến node liền kề phía trước (có cùng _parentNode_). Ví dụ:
 
 ### [Node.nextSibling](https://developer.mozilla.org/en/docs/Web/API/Node/nextSibling)
 
-trỏ đến node liền kề phía sau (có cùng _parentNode_). Ví dụ: với node _p_ (thứ nhất), _nextSibling_ là _p _(thứ 2).
+trỏ đến node liền kề phía sau (có cùng _parentNode_). Ví dụ: với node _p_ (thứ nhất), _nextSibling_ là _p_(thứ 2).
 
 ## Một số phương thức phổ biến khi sử dụng DOM
 

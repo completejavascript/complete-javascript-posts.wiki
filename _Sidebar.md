@@ -25,14 +25,13 @@
   * [JavaScript Tint Color](https://github.com/completejavascript/complete-javascript-posts/wiki/JavaScript-Tint-Color)
   * [JavaScript Web Worker](https://github.com/completejavascript/complete-javascript-posts/wiki/JavaScript-Web-Worker)
 
-* Lập trình cơ bản
-  * [Những ngôn ngữ lập trình nên học năm 2017](https://completejavascript.com/nhung-ngon-ngu-lap-trinh-nen-hoc-nam-2017/)
-  * [Danh ngôn lập trình JavaScript – Phần 1](https://completejavascript.com/danh-ngon-lap-trinh-javascript-phan-1/)
-  * [Phân biệt coder, programmer, developer và software engineer](https://completejavascript.com/phan-biet-coder-programmer-developer-va-software-engineer/)
-  * [Phân biệt các loại hacker – black hat, grey hat và white hat](https://completejavascript.com/phan-biet-cac-loai-hacker-black-hat-grey-hat-va-white-hat/)
-  * [Top 5 Framework JavaScript mới nhất cho phát triển web và app](https://completejavascript.com/top-5-framework-javascript-moi-nhat-cho-phat-trien-web-va-app/)
-  * [Hướng dẫn các câu lệnh Git cơ bản](https://completejavascript.com/huong-dan-cac-cau-lenh-git-co-ban/)
-  * [Phân biệt var và let trong JavaScript](https://completejavascript.com/phan-biet-var-va-let-trong-javascript/)
+* [Lập trình cơ bản](https://github.com/completejavascript/complete-javascript-posts/wiki/L%E1%BA%ADp-tr%C3%ACnh-c%C6%A1-b%E1%BA%A3n)
+  * [Những ngôn ngữ lập trình nên học năm 2017](https://github.com/completejavascript/complete-javascript-posts/wiki/Nh%E1%BB%AFng-ng%C3%B4n-ng%E1%BB%AF-l%E1%BA%ADp-tr%C3%ACnh-n%C3%AAn-h%E1%BB%8Dc-2017)
+  * [Coder, programmer, developer and software engineer](https://github.com/completejavascript/complete-javascript-posts/wiki/Coder,-programmer,-developer-and-software-engineer)
+  * [Hacker – black hat, grey hat and white hat](https://github.com/completejavascript/complete-javascript-posts/wiki/Hacker-%E2%80%93-black-hat,-grey-hat-and-white-hat)
+  * [Top 5 Framework JavaScript](https://github.com/completejavascript/complete-javascript-posts/wiki/Top-5-Framework-JavaScript)
+  * [Basic Git Commands](https://github.com/completejavascript/complete-javascript-posts/wiki/Basic-Git-Commands)
+  * [JavaScript var and let](https://github.com/completejavascript/complete-javascript-posts/wiki/JavaScript-var-and-let)
 
 * [Thủ thuật máy tính](https://github.com/completejavascript/complete-javascript-posts/wiki/Th%E1%BB%A7-thu%E1%BA%ADt-m%C3%A1y-t%C3%ADnh)
   * [Ubuntu commands](https://github.com/completejavascript/complete-javascript-posts/wiki/Ubuntu-commands)

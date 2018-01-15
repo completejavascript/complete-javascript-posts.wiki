@@ -2,23 +2,33 @@ Bài viết được dịch từ website [Technotification](https://www.technot
 
 ## 1\. AngularJS
 
-![AngularJS - Top 5 framework javascript - Completejavascript.com - complete javascript](https://completejavascript.com/wp-content/uploads/2017/08/angulerJS-top-5-framework-javascript-completejavascript.com_.png "AngularJS - Top 5 framework javascript - Completejavascript.com - complete javascript") AngularJS được biết đến là một Framework JavaScript kiểu Model-View Whatever (MVW). Kể từ khi framework này ra đời, nó đã trải qua một số sự thay đổi quan trọng. Hiện tại, sẽ là hợp lý nếu chúng ta gọi đây là một trong những framework hay sử dụng nhất dành cho phát triển ứng dụng kiểu trang web đơn. Ngoài ra, Framework JavaScript này cũng được hỗ trợ từ một cộng đồng lớn nhất các lập trình viên. Và có hai loại AngularJS, bạn có thể tìm hiểu thêm về chúng.
+![AngularJS - Top 5 framework javascript - Completejavascript.com - complete javascript](https://completejavascript.com/wp-content/uploads/2017/08/angulerJS-top-5-framework-javascript-completejavascript.com_.png "AngularJS - Top 5 framework javascript - Completejavascript.com - complete javascript") 
+
+AngularJS được biết đến là một Framework JavaScript kiểu Model-View Whatever (MVW). Kể từ khi framework này ra đời, nó đã trải qua một số sự thay đổi quan trọng. Hiện tại, sẽ là hợp lý nếu chúng ta gọi đây là một trong những framework hay sử dụng nhất dành cho phát triển ứng dụng kiểu trang web đơn. Ngoài ra, Framework JavaScript này cũng được hỗ trợ từ một cộng đồng lớn nhất các lập trình viên. Và có hai loại AngularJS, bạn có thể tìm hiểu thêm về chúng.
 
 ## 2\. ReactJS
 
-![ReactJS - Top 5 framework javascript - complete javascript - completejavascript.com](https://completejavascript.com/wp-content/uploads/2017/08/React-JS-top-5-framework-javascript-completejavascript.com_.png "ReactJS - Top 5 framework javascript - complete javascript - completejavascript.com") Framework JavaScript này dựa trên thư viện nhiều hơn. Nó thường cho thấy hiệu quả cao ở những chương trình động - nhiều tương tác như Facebooks và Instagram. Đây cũng là một trong những framework phát triển mạnh trên thị trường hiện nay. Người ta ước tính là có khoảng 1000 thành viên tích cực tham gia vào nó. Nếu so sánh với AngularJS thì ReactJS chính xác hơn và cung cấp hiệu suất cao hơn vì nó sử dụng [DOM](https://completejavascript.com/co-ban-ve-dom-javascript/) ảo.
+![ReactJS - Top 5 framework javascript - complete javascript - completejavascript.com](https://completejavascript.com/wp-content/uploads/2017/08/React-JS-top-5-framework-javascript-completejavascript.com_.png "ReactJS - Top 5 framework javascript - complete javascript - completejavascript.com") 
+
+Framework JavaScript này dựa trên thư viện nhiều hơn. Nó thường cho thấy hiệu quả cao ở những chương trình động - nhiều tương tác như Facebooks và Instagram. Đây cũng là một trong những framework phát triển mạnh trên thị trường hiện nay. Người ta ước tính là có khoảng 1000 thành viên tích cực tham gia vào nó. Nếu so sánh với AngularJS thì ReactJS chính xác hơn và cung cấp hiệu suất cao hơn vì nó sử dụng [DOM](https://completejavascript.com/co-ban-ve-dom-javascript/) ảo.
 
 ## 3\. Vue.js
 
-![Vue.js - Top 5 framework javascript - Complete JavaScript - completejavascript.com](https://completejavascript.com/wp-content/uploads/2017/08/Vue.js-top-5-framework-javascript-completejavascript.com_.png "Vue.js - Top 5 framework javascript - Complete JavaScript - completejavascript.com") Trong năm 2016, chúng tôi đã trải nghiệm phiên bản Vue 2.0\. Phiên bản này tốt hơn so với Ember, AngularJS và ReactJS (tính đến thời điểm hiện tại). Thêm nữa, chúng tôi thấy rằng người học sẽ học Vue.js nhanh hơn so với các Framework JavaScript khác. Vue.js đã nâng cấp sâu hơn bằng cách cung cấp 2 cách binding dữ liệu và một cải tiến tuyệt vời khác. Điều này được xem như là tốt nhất cho sự phát triển nhanh hơn. Còn nhiều thông tin về Vue.js mà bạn có thể tự tìm hiểu thêm trên Internet.
+![Vue.js - Top 5 framework javascript - Complete JavaScript - completejavascript.com](https://completejavascript.com/wp-content/uploads/2017/08/Vue.js-top-5-framework-javascript-completejavascript.com_.png "Vue.js - Top 5 framework javascript - Complete JavaScript - completejavascript.com") 
+
+Trong năm 2016, chúng tôi đã trải nghiệm phiên bản Vue 2.0\. Phiên bản này tốt hơn so với Ember, AngularJS và ReactJS (tính đến thời điểm hiện tại). Thêm nữa, chúng tôi thấy rằng người học sẽ học Vue.js nhanh hơn so với các Framework JavaScript khác. Vue.js đã nâng cấp sâu hơn bằng cách cung cấp 2 cách binding dữ liệu và một cải tiến tuyệt vời khác. Điều này được xem như là tốt nhất cho sự phát triển nhanh hơn. Còn nhiều thông tin về Vue.js mà bạn có thể tự tìm hiểu thêm trên Internet.
 
 ## 4\. Ember.js
 
-![Ember.js - Top 5 framework javascript - Complete JavaScript - completejavascript.com](https://completejavascript.com/wp-content/uploads/2017/08/ember-js-top-5-framework-javascript-completejavascript.com_.png "Ember.js - Top 5 framework javascript - Complete JavaScript - completejavascript.com") Vào những năm đầu của thế kỉ 21, Ember được cho là một Framework JavaScript tốt nhất cho tất cả các ứng dụng web. Tuy nhiên, framework này vẫn không thay đổi. Ngày nay, Ember.js được xem là sự thúc đẩy cho cộng đồng online, với sự cập nhật thường xuyên và thông qua đó, JavaScript được coi là đúng.
+![Ember.js - Top 5 framework javascript - Complete JavaScript - completejavascript.com](https://completejavascript.com/wp-content/uploads/2017/08/ember-js-top-5-framework-javascript-completejavascript.com_.png "Ember.js - Top 5 framework javascript - Complete JavaScript - completejavascript.com") 
+
+Vào những năm đầu của thế kỉ 21, Ember được cho là một Framework JavaScript tốt nhất cho tất cả các ứng dụng web. Tuy nhiên, framework này vẫn không thay đổi. Ngày nay, Ember.js được xem là sự thúc đẩy cho cộng đồng online, với sự cập nhật thường xuyên và thông qua đó, JavaScript được coi là đúng.
 
 ## 5\. Meteor.js
 
-![Meteor.js - Top 5 framework javascript - Complete JavaScript - Completejavascript.com](https://completejavascript.com/wp-content/uploads/2017/08/meteorjs-top-5-framework-javascript-completejavascript.com_.png "Meteor.js - Top 5 framework javascript - Complete JavaScript - Completejavascript.com") Đây là một Framework JavaScript phổ biến nhất với nhiều người. Từ năm 2013, Meteor.js đã trải qua nhiều sự thay đổi khác nhau, đã làm nó phát triển và nâng cao tỉ lệ việc làm. 
+![Meteor.js - Top 5 framework javascript - Complete JavaScript - Completejavascript.com](https://completejavascript.com/wp-content/uploads/2017/08/meteorjs-top-5-framework-javascript-completejavascript.com_.png "Meteor.js - Top 5 framework javascript - Complete JavaScript - Completejavascript.com") 
+
+Đây là một Framework JavaScript phổ biến nhất với nhiều người. Từ năm 2013, Meteor.js đã trải qua nhiều sự thay đổi khác nhau, đã làm nó phát triển và nâng cao tỉ lệ việc làm. 
 
 Xin chào và hẹn gặp lại bạn ở [bài viết tiếp theo](https://completejavascript.com/cac-cau-lenh-thuong-dung-tren-ubuntu-linux/) trong series [Blog lập trình](https://completejavascript.com/category/blog/). Thân ái,
 

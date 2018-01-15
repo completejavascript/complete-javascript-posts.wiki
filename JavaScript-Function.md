@@ -306,7 +306,9 @@ Cho dãy fibonaci có công thức như sau:
 *   f(0) = f(1) = 1;
 *   f(n) = f(n-1) + f(n-2) với n là số nguyên, n >= 2
 
-Hãy viết hàm số tính f(6) sử dụng hai cách (vòng lặp và đệ quy). Xem code tại [đây](https://github.com/completejavascript/practical-javascript/blob/master/function/function_fibonaci_2.js). Chỉ có 2 bài đơn giản vậy thôi. Hẹn gặp lại bạn ở [bài viết sau](https://completejavascript.com/tim-hieu-javascript-closures/) trong series [JavaScript cơ bản](https://completejavascript.com/category/javascript-co-ban/). Thân ái,
+Hãy viết hàm số tính f(6) sử dụng hai cách (vòng lặp và đệ quy). Xem code tại [đây](https://github.com/completejavascript/practical-javascript/blob/master/function/function_fibonaci_2.js). 
+
+Chỉ có 2 bài đơn giản vậy thôi. Hẹn gặp lại bạn ở [bài viết sau](https://completejavascript.com/tim-hieu-javascript-closures/) trong series [JavaScript cơ bản](https://completejavascript.com/category/javascript-co-ban/). Thân ái,
 
 ## Tham khảo
 

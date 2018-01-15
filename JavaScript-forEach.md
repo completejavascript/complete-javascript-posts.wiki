@@ -1,4 +1,4 @@
-Trong JavaScript, để có thể duyệt [array](https://completejavascript.com/javascript-array-co-ban/) thì **forEach** là một hàm rất hay. Vậy **forEach** cụ thể là như thế nào và cách sử dụng nó ra sao? Chúng ta sẽ cùng tìm hiểu ngay sau đây. **Ví dụ: ** Cho một mảng [numbers](https://completejavascript.com/values-types-va-operators-trong-javascript-phan-1/) = [1, 2, 3, 4, 5, 6,7, 8, 9, 10]. Hãy tính tổng các số trong mảng và hiển thị ra console. Thông thường, chúng ta sẽ giải bài toán này như sau:
+Trong JavaScript, để có thể duyệt [array](https://completejavascript.com/javascript-array-co-ban/) thì **forEach** là một hàm rất hay. Vậy **forEach** cụ thể là như thế nào và cách sử dụng nó ra sao? Chúng ta sẽ cùng tìm hiểu ngay sau đây. **Ví dụ:** Cho một mảng [numbers](https://completejavascript.com/values-types-va-operators-trong-javascript-phan-1/) = [1, 2, 3, 4, 5, 6,7, 8, 9, 10]. Hãy tính tổng các số trong mảng và hiển thị ra console. Thông thường, chúng ta sẽ giải bài toán này như sau:
 
 <pre class="lang:default decode:true">var numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
 var sum = 0;

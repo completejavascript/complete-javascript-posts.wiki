@@ -14,7 +14,11 @@ Sau khi ngôn ngữ lập trình JavaScript được chấp nhận sử dụng b
 
 ## Ứng dụng của JavaScript
 
-[caption id="attachment_313" align="alignleft" width="760"][![JavaScript Everywhere - top ngôn ngữ lập trình nên học 2017 - completejavascript.com](https://completejavascript.com/wp-content/uploads/2017/06/javascript-everywhere-top-ngon-ngu-lap-trinh-nen-hoc-2017-completejavascript.com_.jpg "JavaScript everywhere")](https://github.com/vigetlabs/javascript-everywhere) _Ảnh tham khảo tại https://github.com/vigetlabs/javascript-everywhere_[/caption] JavaScript có rất nhiều ứng dụng trên nhiều môi trường và nền tảng khác khau:
+[![JavaScript Everywhere - top ngôn ngữ lập trình nên học 2017 - completejavascript.com](https://completejavascript.com/wp-content/uploads/2017/06/javascript-everywhere-top-ngon-ngu-lap-trinh-nen-hoc-2017-completejavascript.com_.jpg "JavaScript everywhere")](https://github.com/vigetlabs/javascript-everywhere) 
+
+*_Ảnh tham khảo tại https://github.com/vigetlabs/javascript-everywhere_* 
+
+JavaScript có rất nhiều ứng dụng trên nhiều môi trường và nền tảng khác khau:
 
 *   JavaScript cùng với HTML, CSS trở thành ngôn ngữ không thể thiếu đối với website
 *   Ngoài ra, có rất nhiều [framework JavaScript](https://completejavascript.com/top-5-framework-javascript-moi-nhat-cho-phat-trien-web-va-app/) khác nhau phía front-end: Angular.js, Angular2, ReactJS, Vue.js, Ember.js, Meteor.js, backbone, ...
@@ -23,10 +27,14 @@ Sau khi ngôn ngữ lập trình JavaScript được chấp nhận sử dụng b
 *   JavaScript có thể dùng để xây dựng ứng dụng Desktop với framework: Electron. Những ứng dụng nổi tiếng có thể kể đến là: Atom, Visual Studio Code, GitKraken, Wordpress.com,...
 *   Để xây dựng ứng dụng điện thoại đa nền tảng (Android, IOS) có thể dùng: React-native
 
-Rõ ràng, [JavaScript](https://completejavascript.com/category/javascript-co-ban/) đã trở thành một trong những ngôn ngữ phát triển rất mạnh cùng với độ phổ biến của nó hiện nay. Xứng đáng trở thành [ngôn ngữ lập trình nên học nhất năm 2017](https://completejavascript.com/nhung-ngon-ngu-lap-trinh-nen-hoc-nam-2017/). Trên đây là giới thiệu tổng quan về ngôn ngữ lập trình JavaScript. Trong các bài viết sau, tôi sẽ bắt đầu đi sâu vào các khía cạnh của ngôn ngữ này ([thành phần cơ bản](https://completejavascript.com/values-types-va-operators-trong-javascript-phan-1/), [cấu trúc chương trình](https://completejavascript.com/cau-truc-chuong-trinh-trong-javascript/), [hàm](https://completejavascript.com/tim-hieu-function-javascript/), [đối tượng](https://completejavascript.com/javascript-object-last-but-not-least/), [quản lý lỗi](https://completejavascript.com/debug-javascript-de-hay-kho/), JavaScript với trình duyệt,... và một số ứng dụng). Hẹn gặp lại bạn ở những [bài viết sau](https://completejavascript.com/values-types-va-operators-trong-javascript-phan-1/) trong series [JavaScript cơ bản](https://completejavascript.com/category/javascript-co-ban/). Thân ái,
+Rõ ràng, [JavaScript](https://completejavascript.com/category/javascript-co-ban/) đã trở thành một trong những ngôn ngữ phát triển rất mạnh cùng với độ phổ biến của nó hiện nay. Xứng đáng trở thành [ngôn ngữ lập trình nên học nhất năm 2017](https://completejavascript.com/nhung-ngon-ngu-lap-trinh-nen-hoc-nam-2017/). Trên đây là giới thiệu tổng quan về ngôn ngữ lập trình JavaScript. Trong các bài viết sau, tôi sẽ bắt đầu đi sâu vào các khía cạnh của ngôn ngữ này ([thành phần cơ bản](https://completejavascript.com/values-types-va-operators-trong-javascript-phan-1/), [cấu trúc chương trình](https://completejavascript.com/cau-truc-chuong-trinh-trong-javascript/), [hàm](https://completejavascript.com/tim-hieu-function-javascript/), [đối tượng](https://completejavascript.com/javascript-object-last-but-not-least/), [quản lý lỗi](https://completejavascript.com/debug-javascript-de-hay-kho/), JavaScript với trình duyệt,... và một số ứng dụng). 
+
+Hẹn gặp lại bạn ở những [bài viết sau](https://completejavascript.com/values-types-va-operators-trong-javascript-phan-1/) trong series [JavaScript cơ bản](https://completejavascript.com/category/javascript-co-ban/). Thân ái,
 
 ## Tham khảo
 
 *   [https://vi.wikipedia.org/wiki/JavaScript](https://vi.wikipedia.org/wiki/JavaScript)
 *   [https://en.wikipedia.org/wiki/JavaScript](https://en.wikipedia.org/wiki/JavaScript)
 *   [http://eloquentjavascript.net/00_intro.html](http://eloquentjavascript.net/00_intro.html)
+
+**Bản gốc:** [Blog Complete JavaScript](https://completejavascript.com/gioi-thieu-tong-quan-ve-ngon-ngu-lap-trinh-javascript/)

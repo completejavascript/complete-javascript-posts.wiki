@@ -1,0 +1,2 @@
+* [Ubuntu commands](https://github.com/completejavascript/complete-javascript-posts/wiki/Ubuntu-commands)
+* [Ubuntu installing and removing](https://github.com/completejavascript/complete-javascript-posts/wiki/Ubuntu-installing-and-removing)

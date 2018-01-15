@@ -4,7 +4,8 @@ Những bài viết trước, tôi đã giới thiệu với các bạn kiến t
 
 DOM là viết tắt của Document Object Model - một thành phần [javascript cơ bản](https://completejavascript.com/category/javascript-co-ban/). Hiểu đơn giản thì DOM chính là những phần tử biểu diễn cấu trúc dữ liệu của một trang web. Hãy xem xét một ví dụ đơn giản sau:
 
-<pre class="lang:default decode:true"><!doctype html>
+```html
+<!doctype html>
 <html>
   <head>
     <title>My home page</title>
@@ -15,7 +16,8 @@ DOM là viết tắt của Document Object Model - một thành phần [javascri
     <p>I also wrote a book! Read it
       <a href="http://eloquentjavascript.net">here</a>.</p>
   </body>
-</html></pre>
+</html>
+```
 
 Đây là cấu trúc đơn giản của một trang web. ![Cơ bản về DOM JavaScript 1 - Complete JavaScript - completejavascript.com](https://completejavascript.com/wp-content/uploads/2017/08/Co-ban-ve-DOM-JavaScript-1-completejavascript.com_.png "Cơ bản về DOM JavaScript 1 - Complete JavaScript - completejavascript.com") Ở đây, mỗi hình vuông cùng với nội dung bên trong nó chính là DOM.
 

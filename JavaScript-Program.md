@@ -335,3 +335,5 @@ Thân ái,
 <ul>
  	<li><a href="http://eloquentjavascript.net/02_program_structure.html">http://eloquentjavascript.net/02_program_structure.html</a></li>
 </ul>
+
+**Bản gốc:** [Blog Complete JavaScript](https://completejavascript.com/cau-truc-chuong-trinh-trong-javascript/)

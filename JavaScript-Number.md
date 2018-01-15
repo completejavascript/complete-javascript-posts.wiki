@@ -2,10 +2,10 @@ Trong ngôn ngữ lập trình nói chung và ngôn ngữ lập trình [JavaScr
 
 ## Values (giá trị)
 
-Tôi nhận thấy rằng là con người chúng ta rất hay nói chuyện theo kiểu _**chắc là, có thể**,..._Thực tế là tôi cũng hay nói chuyện kiểu đó. Đơn giản là vì mình sợ nói chắc chắn quá nhỡ sai thì sẽ bị người khác cười (chắc phải sửa thói quen này). Nghĩa là một hiện tượng sẽ có các trạng thái như: đúng, sai, chắc đúng, chắc sai,... Nhưng với thế giới của máy tính, tất cả đều là dữ liệu được biểu diễn dưới dạng bit (0 và 1). Tức là chỉ có đúng (1) hoặc sai (0). Ví dụ số 13 sẽ được biểu diễn dưới dạng bit như sau: 
+Tôi nhận thấy rằng là con người chúng ta rất hay nói chuyện theo kiểu **chắc là, có thể**,... Thực tế là tôi cũng hay nói chuyện kiểu đó. Đơn giản là vì mình sợ nói chắc chắn quá nhỡ sai thì sẽ bị người khác cười (chắc phải sửa thói quen này). Nghĩa là một hiện tượng sẽ có các trạng thái như: đúng, sai, chắc đúng, chắc sai,... Nhưng với thế giới của máy tính, tất cả đều là dữ liệu được biểu diễn dưới dạng bit (0 và 1). Tức là chỉ có đúng (1) hoặc sai (0). Ví dụ số 13 sẽ được biểu diễn dưới dạng bit như sau: 
 
-![number 13 respresent in values, types, operators post at completejavascript.com](https://completejavascript.com/wp-content/uploads/2017/04/number-13-respresent-values-types-operators-completejavascript.com_-300x71.png "number 13 respresent in values, types, operators post at completejavascript.com")     
-  
+![number 13 respresent in values, types, operators post at completejavascript.com](https://completejavascript.com/wp-content/uploads/2017/04/number-13-respresent-values-types-operators-completejavascript.com_-300x71.png "number 13 respresent in values, types, operators post at completejavascript.com")
+
 Như trên, số nhị phân 00001101 hay 8 + 4 + 1 = 13. Tưởng tượng, chúng ta có rất nhiều chuỗi bit như vậy. Và làm sao chúng ta có thể lấy ra được thông tin từ đó? Câu trả lời là: chúng ta sẽ chia chúng ra thành các khối. Trong [JavaScript](https://completejavascript.com/category/javascript-co-ban/), những khối đó được gọi là **values**. Mặc dù, values (giá trị) được tạo bởi các bit. Tuy nhiên, mỗi giá trị sẽ có một kiểu dữ liệu để xác định chúng.
 
 ## Types (kiểu dữ liệu)
@@ -137,7 +137,11 @@ console.log(parseFloat(t)); // => 69
 console.log(parseFloat(u)); // => 101.01</pre>
 ```
 
-Trên đây là những kiến thức cơ bản về values, types. Theo dự kiến ban đầu thì tôi định viết gộp cả phần **strings**, **booleans** và **operators** vào. Nhưng khi viết đến đây thì thấy dài quá. Một phần vì nghĩ dài quá các bạn không đọc. Một phần cũng vì lười. Nên tôi sẽ viết tiếp [phần 2](https://completejavascript.com/values-types-va-operators-trong-javascript-phan-2/) sau trong series [JavaScript cơ bản](https://completejavascript.com/category/javascript-co-ban/). Rất vui vì bạn đã quan tâm tới bài viết này. Thân ái,
+Trên đây là những kiến thức cơ bản về values, types. Theo dự kiến ban đầu thì tôi định viết gộp cả phần **strings**, **booleans** và **operators** vào. Nhưng khi viết đến đây thì thấy dài quá. Một phần vì nghĩ dài quá các bạn không đọc. Một phần cũng vì lười. Nên tôi sẽ viết tiếp [phần 2](https://completejavascript.com/values-types-va-operators-trong-javascript-phan-2/) sau trong series [JavaScript cơ bản](https://completejavascript.com/category/javascript-co-ban/). 
+
+Rất vui vì bạn đã quan tâm tới bài viết này. 
+
+Thân ái,
 
 ## Tham khảo
 

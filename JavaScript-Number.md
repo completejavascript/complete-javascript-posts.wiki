@@ -24,7 +24,7 @@ var x = -3.14;  // negative float
 var x = 2e3;    // => 2*10^3 = 2000
 var x = 2e-3;   // => 2*10^(-3) = 0.002
 var x = 0xFF;   // hexadecimal: 15*16 + 15 = 255
-var x = 067;    // octal: 6*8 + 7 = 55</pre>
+var x = 067;    // octal: 6*8 + 7 = 55
 ```
 
 Đối với ngôn ngữ lập trình C/C++, numbers được chia ra nhiều kiểu như: int, long, float, double,...Mỗi kiểu sẽ sử dụng số lượng bit khác nhau để lưu numbers. Nhưng JavaScript lại chỉ sử dụng 64 bit để biểu diễn numbers theo chuẩn IEEE 754. Mỗi cách sẽ có những ưu, nhược điểm riêng. Theo quan điểm cá nhân thì tôi thấy cách lưu trữ của JavaScript có ưu nhược điểm sau:
@@ -59,7 +59,7 @@ console.log(x === z); // => Infinity === Infinity = true
 console.log(x == z);  // => Infinity == Infinity = true
 console.log(x > z);   // => Infinity > Infinity = false
 console.log(x == y);  // => Infinity == -Infinity = false
-console.log(x > y);   // => Infinity > -Infinity = true</pre>
+console.log(x > y);   // => Infinity > -Infinity = true
 ```
 
 *   **NaN** viết tắt của _Not a Number_. Nó được dùng để biểu diễn cho kết quả một số phép tính như: Infinity - Infinity = NaN hay 0 / 0 = NaN hoặc 2 * 'ba' = NaN... Một số ví dụ để bạn thấy:
@@ -74,7 +74,7 @@ console.log(x);   // => Infinity
 console.log(y);   // => -Infinity
 console.log(z);   // => NaN
 console.log(t);   // => NaN
-console.log(w);   // => NaN</pre>
+console.log(w);   // => NaN
 ```
 
 #### Methods (phương thức) đối với numbers
@@ -107,7 +107,7 @@ console.log(l.toPrecision(2));   // => 1.0e+2 : đưa số chữ số về 2 nê
 console.log(l.toPrecision(4));   // => 99.70 : làm tròn
 
 var o = 1.234;
-console.log(o.valueOf());        // => 1.234 : không làm gì (đặc biệt kết quả vẫn là number)</pre>
+console.log(o.valueOf());        // => 1.234 : không làm gì (đặc biệt kết quả vẫn là number)
 ```
 
 #### Một số phương thức toàn cục (Global Methods)
@@ -134,7 +134,7 @@ console.log(parseInt(t));   // => 69
 console.log(parseInt(u));   // => 100 => lấy phần nguyên
 
 console.log(parseFloat(t)); // => 69
-console.log(parseFloat(u)); // => 101.01</pre>
+console.log(parseFloat(u)); // => 101.01
 ```
 
 Trên đây là những kiến thức cơ bản về values, types. Theo dự kiến ban đầu thì tôi định viết gộp cả phần **strings**, **booleans** và **operators** vào. Nhưng khi viết đến đây thì thấy dài quá. Một phần vì nghĩ dài quá các bạn không đọc. Một phần cũng vì lười. Nên tôi sẽ viết tiếp [phần 2](https://completejavascript.com/values-types-va-operators-trong-javascript-phan-2/) sau trong series [JavaScript cơ bản](https://completejavascript.com/category/javascript-co-ban/). 

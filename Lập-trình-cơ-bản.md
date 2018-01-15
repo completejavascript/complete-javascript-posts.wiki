@@ -1,0 +1,6 @@
+* [Những ngôn ngữ lập trình nên học năm 2017](https://github.com/completejavascript/complete-javascript-posts/wiki/Nh%E1%BB%AFng-ng%C3%B4n-ng%E1%BB%AF-l%E1%BA%ADp-tr%C3%ACnh-n%C3%AAn-h%E1%BB%8Dc-2017)
+* [Coder, programmer, developer and software engineer](https://github.com/completejavascript/complete-javascript-posts/wiki/Coder,-programmer,-developer-and-software-engineer)
+* [Hacker – black hat, grey hat and white hat](https://github.com/completejavascript/complete-javascript-posts/wiki/Hacker-%E2%80%93-black-hat,-grey-hat-and-white-hat)
+* [Top 5 Framework JavaScript](https://github.com/completejavascript/complete-javascript-posts/wiki/Top-5-Framework-JavaScript)
+* [Basic Git Commands](https://github.com/completejavascript/complete-javascript-posts/wiki/Basic-Git-Commands)
+* [JavaScript var and let](https://github.com/completejavascript/complete-javascript-posts/wiki/JavaScript-var-and-let)

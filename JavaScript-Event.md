@@ -53,7 +53,6 @@ Tiếp theo ví dụ trên, nếu tôi huỷ đăng ký sự kiện _click_ tr�
 Bình thường để đăng ký sự kiện cho nhiều node bạn có thể sử dụng phương thức _**addEventListener**_ cho mỗi node. Tuy nhiên, thực tế bạn có thể chỉ cần sử dụng phương thức trên 1 lần và sử dụng thuộc tính target của [đối tượng](https://completejavascript.com/javascript-object-last-but-not-least/) event để phân biệt node được gọi. Hãy xem ví dụ sau:
 
 ```html
-<pre class="lang:default decode:true">
 <button>A</button>
 <button>B</button>
 <button>C</button>
@@ -65,7 +64,7 @@ Bình thường để đăng ký sự kiện cho nhiều node bạn có thể s�
    else if (event.target.nodeName == "P")
      console.log("Paragraph clicked", event.target.textContent);
  });
-</script></pre>
+</script>
 ```
 
 Trong ví dụ trên, tôi chỉ cần gọi phương thức _**addEventListener**_ một lần. Sau đó, tôi chỉ cần sử dụng _event.target.nodeName_ để biết được node nào thật sự được _click_.
@@ -74,14 +73,16 @@ Trong ví dụ trên, tôi chỉ cần gọi phương thức _**addEventListene
 
 Một số Event JavaScript có sẵn hàm thực hiện mặc định. Ví dụ: khi bạn click vào một link thì bạn sẽ được chuyển hướng đến trang của link đó, hay khi bạn click chuột phải thì sẽ có một context menu hiện ra,... Tuy nhiên, nếu bạn không muốn thực hiện những hàm mặc định đó thì bạn có thể sử dụng phương thức **_preventDefault._** Ví dụ:
 
-<pre class="lang:default decode:true"><a href="https://developer.mozilla.org/">MDN</a>
+```html
+<a href="https://developer.mozilla.org/">MDN</a>
 <script>
   var link = document.querySelector("a");
   link.addEventListener("click", function(event) {
     console.log("Nope.");
     event.preventDefault();
   });
-</script></pre>
+</script>
+```
 
 Trong ví dụ trên, khi bạn nhấn vào link thì bạn sẽ không được chuyển đến trang https://developer.mozilla.org.
 

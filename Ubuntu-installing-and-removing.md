@@ -61,7 +61,7 @@ Tôi sẽ chuyển file _**.rpm**_ thành file _**.deb**_ để làm giống nh�
 
 *   Di chuyển đến thư mục chứa file: _**cd Desktop** _(đây chỉ là ví dụ, thực tế bạn có thể đặt file ở thư mục khác)
 *   Thêm quyền cho file: _**sudo chmod +x filename.bin**_
-*   Cài đặt: _**./filename.bin **_
+*   Cài đặt: _**./filename.bin**_
 *   Sau đó chương trình sẽ cài đặt trong Terminal!
 
 #### Cài đặt phần mềm từ tarball
@@ -83,8 +83,8 @@ Một tarball (thường là các file .tar , .tar.gz , .tgz , .tar.bz2 , .tbz2 
 
 *   Mở terminal lên, dùng lệnh cd để di chuyển tới nơi đã bung file ở bước trước
 *   gõ _**./configure**_ : mục đích là để kiểm tra xem hệ thống có đầy đủ các phần mềm để cài đặt chưa, nếu thiếu thì ta phải cài đặt các phần mềm đó trước
-*   gõ _**make **_: chờ cho tới khi hoàn thành rồi đến bước tiếp theo
-*   gõ _**sudo ****make install**_ : đợi cho tới khi kết thúc là hoàn thành cài đặt.
+*   gõ _**make**_: chờ cho tới khi hoàn thành rồi đến bước tiếp theo
+*   gõ _**sudo** **make install**_ : đợi cho tới khi kết thúc là hoàn thành cài đặt.
 
 **Để gỡ phần mềm:**
 

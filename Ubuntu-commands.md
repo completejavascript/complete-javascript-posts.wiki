@@ -7,7 +7,11 @@ Có hai cách để mở Terminal trên Ubuntu:
 *   Cách 1: Nhấn phím cửa sổ, sau đó gõ Terminal, biểu tượng Terminal sẽ hiện ra. Bạn chỉ cần click chuột vào để mở nó.
 *   Cách 2: Sử dụng phím tắt: **Ctrl Alt T**
 
-Lúc này, Terminal sẽ hiện lên như sau: ![Các câu lệnh thường dùng trên Ubuntu - Linux - Complete JavaScript - Completejavascript.com](https://completejavascript.com/wp-content/uploads/2017/08/Cac-cau-lenh-thuong-dung-tren-ubuntu-linux-completejavascript.com_.png "Các câu lệnh thường dùng trên Ubuntu - Linux - Complete JavaScript - Completejavascript.com") Để mở một Terminal mới bạn có thể sử dụng lại hai cách trên. Trường hợp bạn muốn mở Terminal mới nằm trong cửa sổ hiện tại thì bạn có thể sử dụng tổ hợp phím: **Ctrl Shift T** ![Các câu lệnh thường dùng trên Ubuntu - Linux - 2 - Complete JavaScript - Completejavascript.com](https://completejavascript.com/wp-content/uploads/2017/08/Cac-cau-lenh-thuong-dung-tren-ubuntu-linux-2-completejavascript.com_.png)
+Lúc này, Terminal sẽ hiện lên như sau: ![Các câu lệnh thường dùng trên Ubuntu - Linux - Complete JavaScript - Completejavascript.com](https://completejavascript.com/wp-content/uploads/2017/08/Cac-cau-lenh-thuong-dung-tren-ubuntu-linux-completejavascript.com_.png "Các câu lệnh thường dùng trên Ubuntu - Linux - Complete JavaScript - Completejavascript.com") 
+
+Để mở một Terminal mới bạn có thể sử dụng lại hai cách trên. Trường hợp bạn muốn mở Terminal mới nằm trong cửa sổ hiện tại thì bạn có thể sử dụng tổ hợp phím: **Ctrl Shift T** 
+
+![Các câu lệnh thường dùng trên Ubuntu - Linux - 2 - Complete JavaScript - Completejavascript.com](https://completejavascript.com/wp-content/uploads/2017/08/Cac-cau-lenh-thuong-dung-tren-ubuntu-linux-2-completejavascript.com_.png)
 
 ## Danh sách các câu lệnh thường dùng
 
@@ -25,12 +29,12 @@ Hiển thị danh sách các tập tin và thư mục trong thư mục hiện t�
 
 Thay đổi vị trí thư mục hiện tại - di chuyển đến vị trí thư mục khác. Một số cách khác nhau khi sử dụng lệnh **cd** là:
 
-*   **cd . **: đứng nguyên ở thư mục hiện tại
+*   **cd .**: đứng nguyên ở thư mục hiện tại
 *   **cd ..** : di chuyển đến thư mục cha của thư mục hiện tại
 *   **cd -** : di chuyển đến thư mục trước khi di chuyển đến thư mục hiện tại
 *   **cd** hoặc **cd ~**: di chuyển đến thư mục **/home/username** (ví dụ với tôi là: /home/lampv). Đây là vị trí thư mục mặc định mỗi khi bạn mở Terminal. Và bạn có toàn quyền đối với thư mục này.
 *   **cd /** : di chuyển đến thư mục root - thư mục gốc chứa mọi thư mục, trong đó có home/username
-*   **cd <tên thư mục con> **: di chuyển đến thư mục con bên trong thư mục hiện tại
+*   **cd <tên thư mục con>**: di chuyển đến thư mục con bên trong thư mục hiện tại
 *   **cd <đường dẫn đến thư mục>** : di chuyển đến thư mục với đường dẫn là đường dẫn cứng. Đường dẫn cứng có thể ví dụ như: **/home/lampv/Documents, ~/Documents/abc**, ...
 
 #### cp (copy)
@@ -51,7 +55,7 @@ Dùng để di chuyển tập tin đến một thư mục mới đồng thời �
 
 Dùng để xoá tập tin hay thư mục.
 
-*   **rm <tên tập tin> **: dùng để xoá tập tin
+*   **rm <tên tập tin>**: dùng để xoá tập tin
 *   **rm <tên thư mục>** : dùng để xoá một thư mục rỗng
 *   **rm -r <tên thư mục>** : xoá bất kỳ thư mục nào
 

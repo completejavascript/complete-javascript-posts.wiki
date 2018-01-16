@@ -4,12 +4,14 @@ Cách đây khoảng 3 - 4 năm, khi đang học về lập trình Android, tôi
 
 JSON viết tắt bởi **JavaScript Object Notation**. Dịch nôm na thì nó là "Kí hiệu object trong JavaScript".
 
-<pre class="lang:default decode:true">{
+```js
+{
  "type": "laptop",
  "brand": "Sony",
  "operating system": "Windows 7",
  "graphic card": "NVIDIA"
-}</pre>
+}
+```
 
 Nếu bạn đã biết về [JavaScript Object](https://completejavascript.com/javascript-object-last-but-not-least/) thì bạn có thể thấy rằng ví dụ trên cũng chính là biểu diễn cho một Object trong JavaScript. Trong đó, gồm có hai thành phần:
 
@@ -20,10 +22,12 @@ Nếu bạn đã biết về [JavaScript Object](https://completejavascript.com/
 
 JSON thường được dùng trong cơ sở dữ liệu NoSQL (ví dụ như MongoDB) và là một chuẩn giao tiếp trên web. Khi một client gửi request lên server thì server có thể gửi kết quả trả về dạng JSON (hoặc XML). Client bóc tách kết quả đó và dựa vào **key** để lấy ra thông tin cần thiết. Việc sử dụng JSON thay vì XML giúp giảm thời gian truy xuất dữ liệu và giảm dung lượng gói tin. Quay lại ví dụ trên, nếu tôi dùng XML để biểu diễn thì nó sẽ như sau:
 
-<pre class="lang:default decode:true"><type> laptop </type>
+```js
+<type> laptop </type>
 <brand> Sony </brand>
 <operatin_system> Windows 7 </operating_system>
-<graphic_card> NVIDIA </graphic_card></pre>
+<graphic_card> NVIDIA </graphic_card>
+```
 
 Rõ ràng, XML phức tạp hơn JSON ở chỗ là XML cần phải có 2 thành phần **thẻ** **đóng** và **thẻ mở **để xác định một thuộc tính. Trong khi JSON thì chỉ cần 1 thành phần là **key**.
 
@@ -45,7 +49,8 @@ JavaScript cung cấp sẵn cho chúng ta hai hàm số là: **JSON.stringify** 
 
 Hãy xem ví dụ sau:
 
-<pre class="lang:default decode:true">var string = JSON.stringify({name: "X", born: 1990});
+```js
+var string = JSON.stringify({name: "X", born: 1990});
 console.log(string);
 // => {"name":"X","born":1990}
 
@@ -53,7 +58,8 @@ var obj = JSON.parse(string);
 console.log(obj.name);
 // => X
 console.log(obj.born);
-// => 1990</pre>
+// => 1990
+```
 
 Điều đó đồng nghĩa với việc nếu bạn muốn chỉnh sửa JSON thì có thể convert nó thành Object để sửa đổi các thuộc tính, giá trị. Sau đó convert [JavaScript](https://completejavascript.com/category/javascript-co-ban/) Object đó ngược lại thành JSON.
 

@@ -33,15 +33,18 @@ Cụ thể về từng status-code, bạn có thể tìm hiểu thêm tại [đ�
 
 Thông thường, vì lý do an toàn nên server sẽ chặn các request từ các tên miền khác với "tên miền của server". Do đó, bạn sẽ không thể thực hiện gửi HTTP request đến server sử dụng XMLHttpRequest từ localhost. Sau đây, tôi sẽ sử dụng server chuyên dùng để test HTTP request tại: [https://httpbin.org/](https://httpbin.org/) Ví dụ sau gửi phương thức request dạng GET đến [https://httpbin.org/get](https://httpbin.org/get):
 
-<pre class="lang:default decode:true">var req = new XMLHttpRequest();
+```js
+var req = new XMLHttpRequest();
 req.open("GET", "https://httpbin.org/get", false);
 req.send(null);
 console.log(req.status);
-console.log(req.responseText);</pre>
+console.log(req.responseText);
+```js
 
 Kết quả trả về là:
 
-<pre class="lang:default decode:true">200
+```js
+200
 {
   "args": {}, 
   "headers": {
@@ -55,7 +58,8 @@ Kết quả trả về là:
   }, 
   "origin": "183.81.50.73", 
   "url": "https://httpbin.org/get"
-}</pre>
+}
+```
 
 ### Giải thích
 
@@ -72,17 +76,22 @@ Lúc này, request mới được cấu hình. Để gửi request này đến s
 
 Ngoài ra, nhiều trường hợp bạn phải chèn thêm header cho request thì server mới chấp nhận. Để làm được việc này, bạn có thể sử dụng phương thức [setRequestHeader](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/setRequestHeader) đơn giản như sau:
 
-<pre class="lang:default decode:true ">XMLHttpRequest.setRequestHeader(header, value)</pre>
+```js
+XMLHttpRequest.setRequestHeader(header, value)
+```
 
 Ví dụ, để cấu hình request sử dụng body kiểu JSON, bạn có thể set header "Content-Type":
 
-<pre class="lang:default decode:true">req.setRequestHeader("Content-Type", "application/json;charset=UTF-8");</pre>
+```js
+req.setRequestHeader("Content-Type", "application/json;charset=UTF-8");
+```
 
 ### Sử dụng XMLHttpRequest với phương thức POST
 
 Ví dụ sau gửi phương thức request dạng POST đến [https://httpbin.org/post](https://httpbin.org/post):
 
-<pre class="lang:default decode:true ">var req = new XMLHttpRequest();
+```js
+var req = new XMLHttpRequest();
 req.open("POST", "https://httpbin.org/post", false);
 req.setRequestHeader("Content-Type", "application/json; charset=UTF-8");
 
@@ -93,11 +102,13 @@ var jsonBody = {
 req.send(jsonBody);
 
 console.log(req.status);
-console.log(req.responseText);</pre>
+console.log(req.responseText);
+```
 
 Kết quả:
 
-<pre class="lang:default decode:true ">200
+```js
+200
 {
   "args": {}, 
   "data": "[object Object]", 
@@ -117,7 +128,8 @@ Kết quả:
   "json": null, 
   "origin": "183.81.50.73", 
   "url": "https://httpbin.org/post"
-}</pre>
+}
+```
 
 Phần này cũng tương tự như phần sử dụng phương thức GET. Chỉ khác là ở đây, tôi sử dụng phương thức _**setRequestHeader**_ để cấu hình _**content-type**_ là JSON. Khi gửi request, thay vì gửi _**null**_ thì ở đây tôi gửi đi một đối tượng JSON. Đối với các phương thức request còn lại như PUT, DELETE, HEAD,... bạn có thể làm tương tự như hai ví dụ trên.
 
@@ -125,18 +137,21 @@ Phần này cũng tương tự như phần sử dụng phương thức GET. Ch�
 
 Trong các ví dụ trên, tôi mới chỉ sử dụng request đồng bộ. Việc sử dụng request đồng bộ dẫn đến chương trình bị dừng lại để chờ cho đến khi có thông tin phản hồi từ server. Nếu như server bị lỗi, hoặc việc xử lý request mất nhiều thời gian, điều này dẫn đến chương trình sẽ bị dừng hoạt động, trang web sẽ bị <span style="color: #ff0000;">_**đơ**_</span>. Do đó, chỉ nên sử dụng request đồng bộ với những yêu cầu có thể xử lý nhanh. Nhìn chung, bạn nên sử dụng request bất đồng bộ. Như tôi đã nói ở trên, để cấu hình request là bất đồng bộ, bạn chỉ cần truyền vào _**true**_ ở thuộc tính thứ 3 của phương thức _**open**_. Ngoài ra, bạn cần phải [đăng ký sự kiện](https://completejavascript.com/xu-ly-mot-event-javascript-co-ban/) _**load**_ và truyền vào hàm callback - hàm này được thực hiện khi có thông tin phản hồi từ server.
 
-<pre class="lang:default decode:true">var req = new XMLHttpRequest();
+```js
+var req = new XMLHttpRequest();
 req.open("GET", "https://httpbin.org/get", true);
 req.addEventListener('load', function(){
   console.log(req.status);
   console.log(req.responseText);
 });
 req.send(null);
-console.log('Sent');</pre>
+console.log('Sent');
+```
 
 Kết quả:
 
-<pre class="lang:default decode:true ">Sent
+```js
+Sent
 200
 {
   "args": {}, 
@@ -152,11 +167,12 @@ Kết quả:
   "origin": "183.81.50.73", 
   "url": "https://httpbin.org/get"
 }
-</pre>
+```
 
 Kết quả cho thấy, dòng lệnh _**console.log('Sent')**_ được thực hiện ngay sau lệnh _**req.send(null)**_. Và 2 câu lệnh _**console.log(req.status); console.log(req.responseText);**_ chỉ được thực hiện khi có thông tin phản hồi về từ server. Đó chính là cách thức hoạt động của XMLHttpRequest bất đồng bộ. Ngoài ra, bạn có thể đăng ký sự kiện _**error**_ để xử lý trường hợp request bị lỗi:
 
-<pre class="lang:default decode:true ">var req = new XMLHttpRequest();
+```js
+var req = new XMLHttpRequest();
 req.open("GET", "https://httpbin.org/get", true);
 req.addEventListener('load', function(){
   console.log(req.status);
@@ -166,7 +182,8 @@ req.addEventListener('error', function(){
   console.log('Error occurred!');
 })
 req.send(null);
-console.log('Sent');</pre>
+console.log('Sent');
+```
 
 ## Tổng kết
 

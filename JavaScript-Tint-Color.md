@@ -17,7 +17,8 @@ Với mục đích tái sử dụng, tôi đã viết một thư viện đơn gi
 
 ### TintColor.js
 
-<pre class="lang:default decode:true">(function(document, window){ 
+```js
+(function(document, window){ 
   var TintColor = function(srcImage, tintColor, blendMode) {
     this.srcImage = srcImage;
     this.tintColor = tintColor;
@@ -74,7 +75,8 @@ Với mục đích tái sử dụng, tôi đã viết một thư viện đơn gi
     }); 
   }
   window.TintColor = TintColor;
-})(document, window);</pre>
+})(document, window);
+```
 
 #### Hàm khởi tạo:
 
@@ -87,7 +89,7 @@ Với mục đích tái sử dụng, tôi đã viết một thư viện đơn gi
 
 #### Các hàm setter:
 
-*   **<span class="pl-en">setSourceImage(srcImage)</span>**
+*   **setSourceImage(srcImage)**
 *   **setTintColor(tintColor)**
 *   **setBlendMode(blendMode)**
 
@@ -97,7 +99,9 @@ Mục đích của những hàm này là để set lại các thông số url c�
 
 Hàm này trả về một Promise. Trong trường hợp thành công thì kết quả là một [object](https://completejavascript.com/javascript-object-last-but-not-least/) với 3 thông số là url, width, height của bức ảnh gốc, như sau:
 
-<pre class="lang:default decode:true">{url: dataUrl, width: image.width, height: image.height}</pre>
+```js
+{url: dataUrl, width: image.width, height: image.height}
+```
 
 ### Hàm run()
 
@@ -105,7 +109,8 @@ Cũng tương tự như hàm getSize() bên trên, nhưng lần này dataUrl s�
 
 ### Cách sử dụng TintColor.js
 
-<pre class="lang:default decode:true">const srcImg = "start-yellow.png";
+```js
+const srcImg = "start-yellow.png";
 const newColor = "#ff00ff";
 const blendMode = "destination-atop";
 
@@ -148,11 +153,13 @@ function setImage(divElement, srcURL, width, height) {
   divElement.style.height = height + "px";
   divElement.style.backgroundSize = "" + width + "px " + height + "px";
   divElement.style.backgroundImage = "url('" + srcURL + "')";
-}</pre>
+}
+```
 
 *   Đầu tiên, tôi sẽ khởi tạo một đối tượng TintColor:
 
-<pre class="lang:default decode:true ">const srcImg = "start-yellow.png";
+```js
+const srcImg = "start-yellow.png";
 const newColor = "#ff00ff";
 const blendMode = "destination-atop";
 
@@ -160,21 +167,25 @@ var tintWorker;
 
 window.onload = function() {
   tintWorker = new TintColor(srcImg, newColor, blendMode);
-};</pre>
+};
+```
 
 *   Để hiển thị ảnh gốc tôi sẽ dùng hàm getSize(), nếu bạn chưa biết gì về Promise thì có thể tham khảo tại [đây](https://www.tutorialspoint.com/es6/es6_promises.htm).
 
-<pre class="lang:default decode:true">var originImgDiv = document.getElementById("originImg");
+```js
+var originImgDiv = document.getElementById("originImg");
 tintWorker
   .getSize()
   .then(
     result => setImage(originImgDiv, result.url, result.width, result.height),
     error => console.log("Get size of image error: ", error)
-  );</pre>
+  );
+```
 
 *   Cuối cùng để áp dụng Tint Color cho bức ảnh, tôi sẽ dùng hàm run():
 
-<pre class="lang:default decode:true">var tintImgDiv = document.getElementById("newImg");
+```js
+var tintImgDiv = document.getElementById("newImg");
 tintWorker
   .run()
   .then(result =>
@@ -182,16 +193,19 @@ tintWorker
   )
   .catch(error => {
     console.log("Failed to change color of image", error);
-  });</pre>
+  });
+```
 
 *   Hàm setImage() áp dụng [DOM](https://completejavascript.com/co-ban-ve-dom-javascript/) để set lại giá trị width, height, url cho thể div hiển thị bức ảnh.
 
-<pre class="lang:default decode:true ">function setImage(divElement, srcURL, width, height) {
+```js
+function setImage(divElement, srcURL, width, height) {
   divElement.style.width = width + "px";
   divElement.style.height = height + "px";
   divElement.style.backgroundSize = "" + width + "px " + height + "px";
   divElement.style.backgroundImage = "url('" + srcURL + "')";
-}</pre>
+}
+```
 
 Bạn có thể thấy là cách sử dụng [TintColor.js](https://gist.github.com/completejavascript/b7321680794abcbf3cda925b08146380) rất là đơn giản phải không ạ! Tuy nhiên, tôi rất mong muốn nhận được phản hồi của bạn đọc để có thể cải tiến và hoàn thiện thư viện này. Vì vậy, tôi sẽ vui khi nhận được phản hồi của các bạn. Xin chào và hẹn gặp lại bạn ở [bài viết tiếp theo](https://completejavascript.com/javascript-web-worker-javascript-o-background/) trong series [JavaScript nâng cao](https://completejavascript.com/category/javascript/javascript-nang-cao/). Thân ái,
 

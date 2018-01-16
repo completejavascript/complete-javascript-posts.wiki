@@ -36,18 +36,24 @@ Trước khi giới thiệu các câu lệnh Git, tôi muốn nhấn mạnh vớ
 
 Đầu tiên, bạn sẽ cần phải config username và email mà bạn đã đăng ký trên Github. Thực tế, Git hỗ trợ 3 tuỳ chọn là --global, --system, --local. Tuy nhiên, tôi thường chọn --global.
 
-<pre class="lang:default decode:true ">$ git config --global user.name <username>
-$ git config --global user.email <email></pre>
+```bash
+$ git config --global user.name <username>
+$ git config --global user.email <email>
+```
 
 Để kiểm tra lại thông tin mà bạn đã config, sử dụng câu lệnh Git sau:
 
-<pre class="lang:default decode:true">$ git config --list</pre>
+```bash
+$ git config --list
+```
 
 ### Init
 
 Câu lệnh Git này dùng để tạo mới một project trên máy. Bạn có thể tạo ở bất kì đâu tuỳ thích.
 
-<pre class="lang:default decode:true ">$ git init</pre>
+```bash
+$ git init
+```
 
 Sau khi chạy câu lệnh này xong, một thư mục ẩn _**.git**_ sẽ xuất hiện. Thư mục này chứa thông tin cấu hình của project Git.
 
@@ -55,80 +61,110 @@ Sau khi chạy câu lệnh này xong, một thư mục ẩn _**.git**_ sẽ xu�
 
 Câu lệnh Git này dùng để copy 1 project từ Local Respository đến một thư mục khác, hoặc từ server về máy tính của bạn. Để clone một project từ Local Respository trên máy:
 
-<pre class="lang:default decode:true">$ git clone /path/to/repository/</pre>
+```bash
+$ git clone /path/to/repository/
+```
 
 Để clone một project trên server, bạn có thể sử dụng https hoặc ssh:
 
 *   https:
 
-<pre class="lang:default decode:true">$ git clone username@serverAddress:/path/to/project</pre>
+```bash
+$ git clone username@serverAddress:/path/to/project
+```
 
 *   ssh:
 
-<pre class="lang:default decode:true">$ git clone ssh://username@serverAddress/path/to/project</pre>
+```bash
+$ git clone ssh://username@serverAddress/path/to/project
+```
 
 ### Branch
 
 Khi sử dụng Git, bạn có thể tạo ra nhiều nhánh (branch) khác nhau. Câu lệnh Git này dùng để kiểm tra branch hiện tại:
 
-<pre class="lang:default decode:true">$ git branch</pre>
+```bash
+$ git branch
+```
 
 Mặc định ban đầu bạn sẽ ở nhánh _**master**_ - nhánh chính. Để tạo mới một branch:
 
-<pre class="lang:default decode:true ">$ git branch <name_branch></pre>
+```bash
+$ git branch <name_branch>
+```
 
 ### Checkout
 
 Trước khi muốn thay đổi source code, điều đầu tiên mà bạn cần phải làm là _**checkout**_ một nhánh. Để checkout một nhánh, bạn dùng câu lệnh Git sau:
 
-<pre class="lang:default decode:true ">$ git checkout <name_branch></pre>
+```bash
+$ git checkout <name_branch>
+```
 
 Để tạo mới một nhánh và checkout luôn nhánh đó thì bạn dùng câu lệnh:
 
-<pre class="lang:default decode:true ">$ git checkout -b <name_branch></pre>
+```bash
+$ git checkout -b <name_branch>
+```
 
 Ngoài ra, để quay lại nhánh master:
 
-<pre class="lang:default decode:true ">$ git checkout master</pre>
+```bash
+$ git checkout master
+```
 
 ### Add
 
 Sau khi bạn thay đổi source code: thêm mới, sửa, xoá files,... Bạn cần phải cập nhật lên Staging Area. Để cập nhật hết các files:
 
-<pre class="lang:default decode:true ">$ git add .</pre>
+```bash
+$ git add .
+```
 
 Cập nhật các files với đuôi xác định:
 
-<pre class="lang:default decode:true ">$ git add .<tên đuôi></pre>
+```bash
+$ git add .<tên đuôi>
+```
 
 Cập nhật các files dựa vào tên của chúng:
 
-<pre class="lang:default decode:true ">$ git add <name_file_1> [<name_file_2> ... <name_file_n>]</pre>
+```bash
+$ git add <name_file_1> [<name_file_2> ... <name_file_n>]
+```
 
 ### Commit
 
 Sau lệnh add, bạn cần sử dụng câu lệnh Commit để đây thông tin thay đổi lên Local Respository:
 
-<pre class="lang:default decode:true"> git commit -am 'nội dung tuỳ thích'</pre>
+```bash
+$ git commit -am 'nội dung tuỳ thích'
+```
 
 ### Push
 
 Sau câu lệnh Commit, thông tin mới chỉ được cập nhật lên Local Repository. Nếu muốn cập nhật lên server thì bạn phải sử dụng câu lệnh push:
 
-<pre class="lang:default decode:true ">$ git push origin <name_branch></pre>
+```bash
+$ git push origin <name_branch>
+```
 
 Ngoài ra, nếu chưa tồn tại remote trên server thì bạn cần phải add mới một remote trước rồi mới push:
 
-<pre class="lang:default decode:true ">git remote add origin <remote_url>
-git push origin <name_branch></pre>
+```bash
+$ git remote add origin <remote_url>
+$ git push origin <name_branch>
+```
 
-<span style="color: #ff0000;">**Chú ý**</span>: <remote_url> ở đây cũng chính là link đến project trên server, như: https://github.com/user/repo.git
+**Chú ý**<: <remote_url> ở đây cũng chính là link đến project trên server, như: https://github.com/user/repo.git
 
 ### Fetch
 
 Câu lệnh Git này dùng để lấy source code từ server về Local Repository:
 
-<pre class="lang:default decode:true ">$ git fetch <name_branch></pre>
+```bash
+$ git fetch <name_branch>
+```
 
 ### Pull
 

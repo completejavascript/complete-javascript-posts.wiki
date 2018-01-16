@@ -29,7 +29,7 @@ JSON thường được dùng trong cơ sở dữ liệu NoSQL (ví dụ như Mo
 <graphic_card> NVIDIA </graphic_card>
 ```
 
-Rõ ràng, XML phức tạp hơn JSON ở chỗ là XML cần phải có 2 thành phần **thẻ** **đóng** và **thẻ mở **để xác định một thuộc tính. Trong khi JSON thì chỉ cần 1 thành phần là **key**.
+Rõ ràng, XML phức tạp hơn JSON ở chỗ là XML cần phải có 2 thành phần **thẻ** **đóng** và **thẻ mở**để xác định một thuộc tính. Trong khi JSON thì chỉ cần 1 thành phần là **key**.
 
 ## So sánh với JavaScript Object
 

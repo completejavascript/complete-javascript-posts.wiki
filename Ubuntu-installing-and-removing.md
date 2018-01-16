@@ -53,7 +53,7 @@ Tôi sẽ chuyển file _**.rpm**_ thành file _**.deb**_ để làm giống nh�
 *   Mở Terminal
 *   Cài đặt gói _**alien**_ với câu lệnh: _**sudo apt-get install alien**_
 *   Convert file từ ._**rpm**_ thành ._**deb**_ với câu lệnh: _**sudo alien -k filename.rpm**_
-*   Sau bước trên bạn đã có một tệp tin là _**f****ilename.deb**_, tiếp tục click vào để cài đặt.
+*   Sau bước trên bạn đã có một tệp tin là _**filename.deb**_, tiếp tục click vào để cài đặt.
 
 #### Cài đặt file .bin
 

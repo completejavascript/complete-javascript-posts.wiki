@@ -10,30 +10,34 @@ Web Worker là một phương tiện đơn giản giúp cho trang web có thể 
 
 Để kiểm tra xem trình duyệt bạn đang sử dụng có hỗ trợ JavaScript Web Worker hay không, bạn có thể sử dụng **_typeof_**:
 
-<pre class="lang:default decode:true ">if (typeof(Worker) !== "undefined") {
+```js
+if (typeof(Worker) !== "undefined") {
     // Có hỗ trợ JavaScript Web Worker
 } else {
     // Không hỗ trợ JavaScript Web Worker
-}</pre>
+}
+```
 
 ### Tạo file JavaScript cho Web Worker
 
 Một ví dụ đơn giản cho file JavaScript Web Worker:
 
-<pre class="lang:default decode:true">for(var i = 0; i < 10000000000; i++) {
+```js
+for(var i = 0; i < 10000000000; i++) {
   if (i % 1000000000 == 0) postMessage(i);
 }
 
 self.onmessage = function(msg) {
   // Được gọi khi có message gửi từ luồng chính
 }
-</pre>
+```
 
 ### Khởi tạo Web Worker
 
 Giả sử bạn đã tạo một file **web_worker.js**. Để khởi tạo Web Worker, bạn làm như sau:
 
-<pre class="lang:default decode:true ">var w;
+```js
+var w;
 
 function startWorker() {
     // Kiểm tra xem trình duyệt có hỗ trợ JavaScript Web Worker
@@ -52,7 +56,8 @@ function startWorker() {
     } else {
        // Trình duyệt không hỗ trợ JavaScript Web Worker
     }
-}</pre>
+}
+```
 
 Bạn thấy sau khi khởi tạo JavaScript Web Worker, ta có thể implement hai [function](https://completejavascript.com/tim-hieu-function-javascript/) quan trọng là [Worker.onmessage](https://developer.mozilla.org/en-US/docs/Web/API/Worker/onmessage) và [Worker.onerror](https://developer.mozilla.org/en-US/docs/Web/API/AbstractWorker/onerror) để xử lý [event](https://completejavascript.com/xu-ly-mot-event-javascript-co-ban/). Trong đó, **Worker.onerror** được gọi khi có lỗi với Web Worker sau khi khởi tạo. Và **Worker.onmessage** được gọi khi có message từ Worker Thread lên giao diện chính.
 
@@ -60,7 +65,9 @@ Bạn thấy sau khi khởi tạo JavaScript Web Worker, ta có thể implement 
 
 Sau khi khởi tạo Web Worker thì code JavaScript ở background sẽ chạy. Để dừng Web Worker lại, bạn có thể sử dụng phương thức **terminate()**.
 
-<pre class="lang:default decode:true ">w.terminate();</pre>
+```js
+w.terminate();
+```
 
 ### Giao tiếp giữa Web Worker ở luồng chính và background
 
@@ -73,17 +80,20 @@ Sau khi khởi tạo Web Worker thì code JavaScript ở background sẽ chạy.
 
 Trong phương pháp này, tham số truyền vào sẽ là một [object](https://completejavascript.com/javascript-object-last-but-not-least/). Dữ liệu sẽ được copy từ phía gửi sang phía nhận. Ví dụ như sau:
 
-<pre class="lang:default decode:true">function startWorker() {
+```js
+function startWorker() {
   if(typeof(myWorker) != 'undefined') {
     myWorker.postMessage({cmd : 'start', msg : 'hello'});
   } else {
     console.log('[Main]', 'Worker is undefined.');
   }
-}</pre>
+}
+```
 
 Ở đây object gửi đi sẽ là **{cmd : 'start', msg : 'hello'}**. Thực tế, object ở đây có thể là bất kì kiểu dữ liệu nào: [Number](https://completejavascript.com/values-types-va-operators-trong-javascript-phan-1/), [String, Boolean](https://completejavascript.com/values-types-va-operators-trong-javascript-phan-2/), [Array](https://completejavascript.com/javascript-array-co-ban/). Và ở Worker Thread, hàm **onmessage** sẽ được gọi:
 
-<pre class="lang:default decode:true">self.onmessage = function(event) {
+```js
+self.onmessage = function(event) {
   handleMessage(event);
 }
 
@@ -98,12 +108,15 @@ function handleMessage(event) {
     postMessage({cmd : 'stop', msg: 'Good Bye!'});
     self.close();
   }
-}</pre>
+}
+```
 
 Object nhận được từ phía giao diện chính sẽ được lấy từ **data** trong **event**.
 
-<pre class="lang:default decode:true">console.log('[Worker]', 'Worker Thread receives command: ', event.data.cmd, event.data.msg);
-// => [Worker] Worker Thread receives command: start hello</pre>
+```js
+console.log('[Worker]', 'Worker Thread receives command: ', event.data.cmd, event.data.msg);
+// => [Worker] Worker Thread receives command: start hello
+```
 
 Để test chức năng này, tôi có chuẩn bị một ví dụ nhỏ trên [Github](https://github.com/completejavascript/web-worker-test) và [codepen](https://codepen.io/completejavascript/pen/vpRvgm) mà bạn có thể tham khảo. Cách này có một nhược điểm là nếu như bạn gửi dữ liệu lớn, chẳng hạn 500MB, thì sau khi gửi đi, nó sẽ được sao chép. Vì vậy, tổng dữ liệu chiếm sẽ là 500MB + 500MB = 1GB. Điều đó có thể dẫn đến hết bộ nhớ cho phép. Để khắc phục tình trạng này, ta có thể sử dụng Transferable Object như sau.
 
@@ -111,7 +124,8 @@ Object nhận được từ phía giao diện chính sẽ được lấy từ **
 
 Khi sử dụng [Transferable Object](https://developer.mozilla.org/en-US/docs/Web/API/Transferable), dữ liệu được chuyển toàn bộ từ phía gửi sang phía nhận. Dung lượng dữ liệu phía gửi sẽ bị xóa về 0. [Ví dụ](https://github.com/completejavascript/web-worker-transferable-object): Phía Main Thread:
 
-<pre class="lang:default decode:true ">function startWorker() {
+```js
+function startWorker() {
   if(typeof(myWorker) != 'undefined') {
     var arrBuf1 = new ArrayBuffer(1000);
     var arrBuf2 = new ArrayBuffer(100000);
@@ -128,11 +142,13 @@ Khi sử dụng [Transferable Object](https://developer.mozilla.org/en-US/docs/W
   } else {
     console.log('[Main]', 'Worker is undefined.');
   }
-}</pre>
+}
+```
 
 Phía Worker Thread:
 
-<pre class="lang:default decode:true ">self.onmessage = function(event) {
+```js
+self.onmessage = function(event) {
   handleMessage(event);
 }
 
@@ -142,11 +158,13 @@ function handleMessage(event) {
     console.log('[Worker]', 'Length of Array Buffer 1:', event.data.buf1.byteLength);
     console.log('[Worker]', 'Length of Array Buffer 2:', event.data.buf2.byteLength);
   }
-}</pre>
+}
+```
 
 Ở đây, Transferable Object là [ArrayBuffer](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/ArrayBuffer). Kết quả:
 
-<pre class="lang:default decode:true">[Main] Init Web Worker
+```js
+[Main] Init Web Worker
 [Main] Before Transfering:
 [Main] Length of Array Buffer 1: 1000
 [Main] Length of Array Buffer 2: 100000
@@ -157,9 +175,10 @@ function handleMessage(event) {
 
 [Worker] Worker Thread receives command: start
 [Worker] Length of Array Buffer 1: 1000
-[Worker] Length of Array Buffer 2: 100000</pre>
+[Worker] Length of Array Buffer 2: 100000
+```
 
-<span style="color: #ff0000;">**Chú ý:**</span>
+**Chú ý:**
 
 *   Việc thực hiện lệnh tại **onmessage** sẽ được thực hiện tuần tự. Nghĩa là khi bạn gửi 10 lệnh **postMessage**, thì ở phía nhận, nó sẽ thực hiện lần lượt từng lệnh một, hết lệnh này mới đến lệnh khác.
 *   Worker Thread có thể tự đóng nó bằng cách gọi: **self.close()**.

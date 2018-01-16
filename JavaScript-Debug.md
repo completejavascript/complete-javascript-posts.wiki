@@ -15,19 +15,22 @@ Nếu như bug là lỗi thì debug hay debugging chính là quá trình tìm ra
 
 Trong con mắt của nhiều lập trình viên, JavaScript là một thứ vô cùng lộn xộn. Lập trình [JavaScript](https://completejavascript.com/category/javascript-co-ban/) chẳng khác nào cực hình. Tuy nhiên, JavaScript có cung cấp cho lập trình viên chế độ "<span style="color: #ff0000;">use strict</span>". Bằng việc khai báo và sử dụng chế độ này, JavaScript sẽ trở nên chính xác và nghiêm ngặt hơn. Do đó, bạn sẽ không thể viết code bừa bãi trong chế độ này. Ví dụ 1: Không sử dụng strict mode
 
-<pre class="lang:default decode:true">x = 10;
+```js
 var Infinity = 10;
-delete Object.prototype;</pre>
+delete Object.prototype;
+```
 
 Ví dụ 2: Sử dụng strict mode
 
-<pre class="lang:default decode:true">'use strict'
+```js
+'use strict'
 x = 10;
 // Uncaught ReferenceError: x is not defined
 var Infinity = 10;
 // Uncaught TypeError: Cannot assign to read only property 'Infinity' of object '#<Window>'
 delete Object.prototype;
-// Uncaught TypeError: Cannot delete property 'prototype' of function Object() { [native code] }</pre>
+// Uncaught TypeError: Cannot delete property 'prototype' of function Object() { [native code] }
+```
 
 Qua hai ví dụ trên, ta thấy rằng: khi sử dụng 'use strict', bạn sẽ không thể sử dụng [biến](https://completejavascript.com/values-types-va-operators-trong-javascript-phan-2/) mà không cần khai báo, không thể gán giá trị cho thuộc tính read-only, không thể delete thuộc tính [prototype](https://completejavascript.com/cac-khia-canh-lap-trinh-huong-doi-tuong-trong-javascript/) của đối tượng [object](https://completejavascript.com/javascript-object-last-but-not-least/). Và còn nhiều cái <span style="color: #ff0000;">**KHÔNG**</span> nữa. Vì vậy, tôi quyết định sẽ viết một bài chi tiết hơn về strict mode sau. Như vậy, việc sử dụng strict mode trong lập trình JavaScript sẽ làm giảm thiểu đáng kể những lỗi không mong muốn.
 
@@ -35,17 +38,20 @@ Qua hai ví dụ trên, ta thấy rằng: khi sử dụng 'use strict', bạn s�
 
 Khi mà việc sử dụng strict mode hay trình duyệt không thể giúp bạn tìm ra lỗi thì đây là lúc mà bạn cần phải testing - kiểm thử chương trình. Và để tránh phát sinh lỗi khi chương trình mở rộng ra, bạn nên kiểm tra kĩ mỗi khi viết thêm một module, hay một [function](https://completejavascript.com/tim-hieu-function-javascript/). Giả sử tôi có đoạn chương trình sau:
 
-<pre class="lang:default decode:true">function Vector(x, y) {
+```js
+function Vector(x, y) {
   this.x = x;
   this.y = y;
 }
 Vector.prototype.plus = function(other) {
   return new Vector(this.x + other.x, this.y + other.y);
-};</pre>
+};
+```
 
 Bây giờ tôi sẽ viết một đoạn chương trình khác để kiểm tra xem đối tượng Vector có hoạt động đúng như mong đợi hay không:
 
-<pre class="lang:default decode:true">function testVector() {
+```js
+function testVector() {
   var p1 = new Vector(10, 20);
   var p2 = new Vector(-10, 5);
   var p3 = p1.plus(p2);
@@ -58,7 +64,8 @@ Bây giờ tôi sẽ viết một đoạn chương trình khác để kiểm tra
   return "everything ok";
 }
 console.log(testVector());
-// => everything ok</pre>
+// => everything ok
+```
 
 Việc viết test như trên gọi là viết <span style="color: #ff0000;">**unit test**</span>. Tuy nhiên, thực tế chúng ta sẽ có những [framework](https://completejavascript.com/top-5-framework-javascript-moi-nhat-cho-phat-trien-web-va-app/) hỗ trợ viết unit test chuyên nghiệp hơn, nhanh gọn hơn.
 
@@ -66,7 +73,8 @@ Việc viết test như trên gọi là viết <span style="color: #ff0000;">**u
 
 Một khi đã xác định được chương trình có bug, công việc tiếp theo là tìm ra vị trí gây ra bug và sửa nó. Ví dụ chương trình sau sẽ chuyển một số _n_, cơ số _base_ thành [string](https://completejavascript.com/values-types-va-operators-trong-javascript-phan-2/):
 
-<pre class="lang:default decode:true">function numberToString(n, base) {
+```js
+function numberToString(n, base) {
   var result = "", sign = "";
   if (n < 0) {
     sign = "-";
@@ -79,11 +87,13 @@ Một khi đã xác định được chương trình có bug, công việc tiế
   return sign + result;
 }
 console.log(numberToString(13, 10));
-// => 1.5e-3231.3e-3221.3e-3211.3e-3201.3e-3191.3e-3181.3…</pre>
+// => 1.5e-3231.3e-3221.3e-3211.3e-3201.3e-3191.3e-3181.3…
+```
 
 Rõ ràng là chương trình hoạt động không đúng mong đợi. Bây giờ ta sẽ phải tìm ra đoạn gây ra lỗi và sửa nó. Chiến lược hiệu quả trong trường hợp này là ta sẽ ghi ra log kết quả sau từng đoạn con của chương trình, để xem đoạn bắt đầu gây ra lỗi.
 
-<pre class="lang:default decode:true ">function numberToString(n, base) {
+```js
+function numberToString(n, base) {
   var result = "", sign = "";
   if (n < 0) {
     sign = "-";
@@ -99,22 +109,26 @@ Rõ ràng là chương trình hoạt động không đúng mong đợi. Bây gi�
   } while (n > 0);
   return sign + result;
 }
-console.log(numberToString(13, 10));</pre>
+console.log(numberToString(13, 10));
+```
 
 Kết quả ta có log như sau:
 
-<pre class="lang:default decode:true ">sign: 
+```js
+sign: 
 n: 13
 result: 3
 n 1.3
 result: 1.33
 n 0.13
 result: 0.131.33
-...</pre>
+...
+```
 
 Bạn đã thấy sự bất ổn chưa? Giá trị log thứ 3 cho thấy <span style="color: #ff0000;">n /= base => 1.3</span>. Trong khi giá trị mong đợi phải là 1\. À thì ra JavaScript khác với C/C++ và Java. Nếu như trong C/C++, Java, 13/10 = 1 thì trong JavaScript 13/10=1.3\. Do đó, ta phải sửa thành n = Math.floor(n/base). Chương trình sẽ hoạt động đúng.
 
-<pre class="lang:default decode:true ">function numberToString(n, base) {
+```js
+function numberToString(n, base) {
   var result = "", sign = "";
   if (n < 0) {
     sign = "-";
@@ -127,7 +141,8 @@ Bạn đã thấy sự bất ổn chưa? Giá trị log thứ 3 cho thấy <span
   return sign + result;
 }
 console.log(numberToString(13, 10));
-// => 13</pre>
+// => 13
+```
 
 Đó chính là một cách mà tôi thường làm khi debug JavaScript. Ngoài cách viết log, bạn cũng có thể set breakpoint giống như bạn debug trên IDE khi lập trình C/C++ hay Java. Đây cũng là một cách debug JavaScript khá hay mà tôi mới biết, nên chắc chắn sẽ thử cách này.
 

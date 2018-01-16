@@ -4,21 +4,26 @@ Trong [bài viết trước](https://completejavascript.com/debug-javascript-de-
 
 Bình thường khi bạn đưa ra một biến mà không khai báo thì mặc định biến đó sẽ trở thành một thuộc tính của đối tượng global. Đối với browser thì đối tượng global đó chính là **window**.
 
-<pre class="lang:default decode:true ">x = 10;
+```js
+x = 10;
 console.log(window.x);
-// => 10</pre>
+// => 10
+```
 
 Ở chế độ strict mode, bạn sẽ bị lỗi _x chưa được định nghĩa_: **Uncaught ReferenceError: x is not defined**
 
-<pre class="lang:default decode:true">x = 10;
+```js
+x = 10;
 console.log(window.x);
-// => Uncaught ReferenceError: x is not defined</pre>
+// => Uncaught ReferenceError: x is not defined
+```
 
 ## 2\. Gán giá trị cho biến global, thuộc tính chỉ đọc, thuộc tính getter
 
 Ở chế độ bình thường, việc gán giá trị cho biến Global như Infinity, NaN,... hay những thuộc tính chỉ đọc,... sẽ không có thông báo lỗi. Mặc dù việc gán giá trị này là hoàn toàn sai và không có ý nghĩa.
 
-<pre class="lang:default decode:true">var undefined = 5;
+```js
+var undefined = 5;
 console.log(undefined);
 // => undefined
 
@@ -46,7 +51,7 @@ Object.preventExtensions(fixed);
 fixed.x = 10;
 console.log(fixed.x);
 // => undefined
-</pre>
+```
 
 Khi ở strict mode, bạn chắc chắn sẽ nhận được lỗi như:
 
@@ -57,7 +62,8 @@ Khi ở strict mode, bạn chắc chắn sẽ nhận được lỗi như:
 *   Uncaught TypeError: Cannot set property x of #<Object> which has only a getter
 *   Uncaught TypeError: Cannot add property x, object is not extensible
 
-<pre class="lang:default decode:true">var undefined = 5;
+```js
+var undefined = 5;
 console.log(undefined);
 // => Uncaught TypeError: Cannot assign to read only property 'undefined' of object '#<Window>'
 
@@ -84,25 +90,30 @@ var fixed = {};
 Object.preventExtensions(fixed);
 fixed.x = 10;
 console.log(fixed.x);
-// => Uncaught TypeError: Cannot add property x, object is not extensible</pre>
+// => Uncaught TypeError: Cannot add property x, object is not extensible
+```
 
 ## 3\. Xoá thuộc tính của đối tượng Global
 
 Bình thường, bạn sẽ không thể xoá thuộc tính của một đối tượng Global, mặc dù không có thông báo lỗi nào. Khi ở strict mode, bạn sẽ bị lỗi nếu cố gắng xoá một thuộc tính của đối tượng Global: Ví dụ: Uncaught TypeError: Cannot delete property 'prototype' of function Object() { [native code] }
 
-<pre class="lang:default decode:true">'use strict';
+```js
+'use strict';
 delete Object.prototype;
-// Uncaught TypeError: Cannot delete property 'prototype' of function Object() { [native code] }</pre>
+// Uncaught TypeError: Cannot delete property 'prototype' of function Object() { [native code] }
+```
 
 ## 4\. Tên tham số trùng nhau ở khai báo hàm
 
 Strict mode yêu cầu các tham số phải có tên khác nhau. Ngược lại thì bạn sẽ gặp lỗi: Uncaught SyntaxError: Duplicate parameter name not allowed in this context
 
-<pre class="lang:default decode:true">function sum(a, a, c){
+```js
+function sum(a, a, c){
   'use strict'
   return a + b + c;
 }
-// => Uncaught SyntaxError: Duplicate parameter name not allowed in this context</pre>
+// => Uncaught SyntaxError: Duplicate parameter name not allowed in this context
+```
 
 ## 5\. Thêm thuộc tính cho những giá trị nguyên thuỷ
 
@@ -112,7 +123,8 @@ Như các bạn đã biết, giá trị nguyên thuỷ bao gồm: [number](https
 *   Uncaught TypeError: Cannot create property 'sailing' on number '14'
 *   Uncaught TypeError: Cannot create property 'you' on string 'with'
 
-<pre class="lang:default decode:true">'use strict';
+```js
+'use strict';
 false.true = false;
 // => Uncaught TypeError: Cannot create property 'true' on boolean 'false'
 
@@ -120,26 +132,30 @@ false.true = false;
 // => Uncaught TypeError: Cannot create property 'sailing' on number '14'
 
 'with'.you = 'far away';
-// => Uncaught TypeError: Cannot create property 'you' on string 'with'</pre>
+// => Uncaught TypeError: Cannot create property 'you' on string 'with'
+```
 
 ## 6\. Xoá một biến thông thường ở Strict mode
 
 Strict mode cấm bạn xoá tên biến. Ngược lại, bạn sẽ bị lỗi là: Uncaught SyntaxError: Delete of an unqualified identifier in strict mode.
 
-<pre class="lang:default decode:true">'use strict';
+```js
+'use strict';
 
 var x = 10;
 delete x;
-// => Uncaught SyntaxError: Delete of an unqualified identifier in strict mode.</pre>
+// => Uncaught SyntaxError: Delete of an unqualified identifier in strict mode.
+```
 
 ## 7\. Đặt tên biến trùng với từ dự trữ
 
 Ngoài từ khoá, [JavaScript](https://completejavascript.com/gioi-thieu-tong-quan-ve-ngon-ngu-lap-trinh-javascript/) quy định danh sách những từ dự trữ - những từ sẽ được sử dụng làm từ khoá ở những phiên bản tiếp theo, như: implements, interface, let, package, private, protected, public, static, và yield. Do đó, strict mode nghiêm cấm bạn đặt tên biến số trùng với những từ này. Nếu bạn đặt tên biến trùng với từ dự trữ thì bạn sẽ bị lỗi như sau: <span class="console-message-text">Uncaught <span class="object-value-error source-code">SyntaxError: Unexpected strict mode reserved word</span></span>
 
-<pre class="lang:default decode:true">'use strict';
+```js
+'use strict';
 var implements = 10;
 <span class="console-message-text">// => Uncaught <span class="object-value-error source-code">SyntaxError: Unexpected strict mode reserved word</span></span> 
-</pre>
+```
 
 ## Kết luận
 

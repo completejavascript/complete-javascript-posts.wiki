@@ -72,12 +72,26 @@ Một tarball (thường là các file .tar , .tar.gz , .tgz , .tar.bz2 , .tbz2 
 
 * **Cách 1**: click vào file, nhấn chuột phải, chọn _**extract here**_ 
 
-* **Cách 2**: dùng dòng lệnh: $ tar zxvf file.tar.gz $ tar zxf file.tar.gz $ tar zxf file.tgz $ tar jxf file.tar.bz2 $ tar jxf file.tbz2 Các tùy chọn chúng ta cung cấp cho tar được mô tả bên dưới:
+* **Cách 2**: dùng một trong các dòng lệnh sau: 
+
+```bash
+$ tar zxvf file.tar.gz 
+$ tar zxf file.tar.gz 
+$ tar zxf file.tgz 
+$ tar jxf file.tar.bz2 
+$ tar jxf file.tbz2 
+```
+
+Các tùy chọn chúng ta cung cấp cho tar được mô tả bên dưới:
 
    -z để lệnh cho tar chạy file này thông qua gzip để giải nén (sử dụng –j cho các file bzip)
+
    -x để bung các file
+
    -v cho “verbose”, để chúng ta có thể thấy danh sách các file đang bung
+
    -f để lệnh cho tar rằng chúng ta đang làm việc với một file
+
 
 **Configure:**
 

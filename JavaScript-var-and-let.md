@@ -12,7 +12,8 @@ Từ trước tới giờ, có thể bạn đã quen dùng **var** để khai b�
 
 ### Ví dụ phân biệt var và let
 
-<pre class="lang:default decode:true">function varvslet() {
+```js
+function varvslet() {
   console.log(i); // i is undefined due to hoisting
   // console.log(j); // ReferenceError: j is not defined
 
@@ -30,7 +31,8 @@ Từ trước tới giờ, có thể bạn đã quen dùng **var** để khai b�
   console.log("i outside ", i); // 3
   // console.log("j outside ", j); // ReferenceError: j is not defined
 }
-varvslet();</pre>
+varvslet();
+```
 
 *   **Let**: trong ví dụ trên biến j được khai báo sử dụng **let**. Bạn có thể thấy rằng biến j chỉ được phép sử dụng trong vòng lặp for. Nếu bạn gọi biến j ngoài vòng lặp for thì đều bị lỗi <span style="color: #ff0000;">**ReferenceError: j is not defined**</span>.
 *   **Var**: phạm vi của biến var là phạm vi của hàm số chứa phần khai báo biến. Do đó, mặc dù biến i được khai báo trong vòng lặp for, nhưng bạn vẫn có thể gọi đến biến i ở mọi vị trí trong hàm số này. Lúc đầu, giá trị của biến i là **undefined**, nên khi bạn gọi console.log(i) lần đầu tiên, giá trị in ra là undefined chứ không phải là lỗi **ReferenceError: i is not defined**.

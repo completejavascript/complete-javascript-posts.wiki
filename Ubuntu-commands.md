@@ -32,7 +32,7 @@ Thay đổi vị trí thư mục hiện tại - di chuyển đến vị trí th�
 *   **cd .**: đứng nguyên ở thư mục hiện tại
 *   **cd ..** : di chuyển đến thư mục cha của thư mục hiện tại
 *   **cd -** : di chuyển đến thư mục trước khi di chuyển đến thư mục hiện tại
-*   **cd** hoặc **cd ~**: di chuyển đến thư mục **/home/username** (ví dụ với tôi là: /home/lampv). Đây là vị trí thư mục mặc định mỗi khi bạn mở Terminal. Và bạn có toàn quyền đối với thư mục này.
+*   **cd** hoặc **cd ~** : di chuyển đến thư mục **/home/username** (ví dụ với tôi là: /home/lampv). Đây là vị trí thư mục mặc định mỗi khi bạn mở Terminal. Và bạn có toàn quyền đối với thư mục này.
 *   **cd /** : di chuyển đến thư mục root - thư mục gốc chứa mọi thư mục, trong đó có home/username
 *   **cd <tên thư mục con>**: di chuyển đến thư mục con bên trong thư mục hiện tại
 *   **cd <đường dẫn đến thư mục>** : di chuyển đến thư mục với đường dẫn là đường dẫn cứng. Đường dẫn cứng có thể ví dụ như: **/home/lampv/Documents, ~/Documents/abc**, ...

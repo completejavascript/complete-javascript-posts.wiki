@@ -12,25 +12,32 @@ Bạn có thể nhớ nội dung của **call**, **apply** và **bind** một c�
 
 Gọi hàm và cho phép bạn truyền vào một object và các đối số phân cách nhau bởi dấu phẩy (**C**omma)
 
-<pre class="lang:default decode:true">function.call(thisArg, arg1, arg2, ...)</pre>
+```js
+function.call(thisArg, arg1, arg2, ...)
+```
 
 ### **apply**
 
 Gọi hàm và cho phép bạn truyền vào một object và các đối số thông qua mảng (**A**rray)
 
-<pre class="lang:default decode:true">fun.apply(thisArg, [argsArray])</pre>
+```js
+fun.apply(thisArg, [argsArray])
+```
 
 ### **bind**
 
 Trả về một hàm số mới, cho phép bạn truyền vào một object và các đối số phân cách nhau bởi dấu phẩy.
 
-<pre class="lang:default decode:true">var newFunction = fun.bind(thisArg[, arg1[, arg2[, ...]]])</pre>
+```js
+var newFunction = fun.bind(thisArg[, arg1[, arg2[, ...]]])
+```
 
 ## So sánh call, apply và bind thông qua ví dụ
 
 ### Hàm call
 
-<pre class="lang:default decode:true">var person1 = {firstName: 'Jon', lastName: 'Kuperman'};
+```js
+var person1 = {firstName: 'Jon', lastName: 'Kuperman'};
 var person2 = {firstName: 'Kelly', lastName: 'King'};
 
 function say(greeting1, greeting2) {
@@ -38,11 +45,13 @@ function say(greeting1, greeting2) {
 }
 
 say.call(person1, 'Hello', 'Good morning'); // => Hello,Good morning Jon Kuperman
-say.call(person2, 'Hello', 'Good morning'); // => Hello,Good morning Kelly King</pre>
+say.call(person2, 'Hello', 'Good morning'); // => Hello,Good morning Kelly King
+```
 
 ### Hàm apply
 
-<pre class="lang:default decode:true">var person1 = {firstName: 'Jon', lastName: 'Kuperman'};
+```js
+var person1 = {firstName: 'Jon', lastName: 'Kuperman'};
 var person2 = {firstName: 'Kelly', lastName: 'King'};
 
 function say(greeting0, greeting1) {
@@ -50,11 +59,13 @@ function say(greeting0, greeting1) {
 }
 
 say.apply(person1, ['Hello', 'Good moring']); // => Hello,Good moring Jon Kuperman
-say.apply(person2, ['Hello', 'Good moring']); // => Hello,Good moring Kelly King</pre>
+say.apply(person2, ['Hello', 'Good moring']); // => Hello,Good moring Kelly King
+```
 
 ### Hàm bind
 
-<pre class="lang:default decode:true">var person1 = {firstName: 'Jon', lastName: 'Kuperman'};
+```js
+var person1 = {firstName: 'Jon', lastName: 'Kuperman'};
 var person2 = {firstName: 'Kelly', lastName: 'King'};
 
 function say(greeting0, greeting1) {
@@ -65,7 +76,8 @@ var sayHelloJon = say.bind(person1, 'Hello', 'Good morning');
 var sayHelloKelly = say.bind(person2, 'Hello', 'Good morning');
 
 sayHelloJon(); // => Hello,Good morning Jon Kuperman
-sayHelloKelly(); // => Hello,Good morning Kelly King</pre>
+sayHelloKelly(); // => Hello,Good morning Kelly King
+```
 
 ## Kết luận
 

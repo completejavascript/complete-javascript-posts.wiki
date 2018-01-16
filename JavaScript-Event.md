@@ -6,7 +6,9 @@
 
 Ở bài viết trước về [DOM](https://completejavascript.com/co-ban-ve-dom-javascript/), bạn biết rằng mỗi phần tử trên trang web là một node. Và chúng ta có thể đăng ký nhận sự kiện cho mỗi node này bằng cách sử dụng phương thức _**addEventListener**_ như sau:
 
-<pre class="lang:default decode:true">Node.addEventListener('tên sự kiện', hàm xử lý);</pre>
+```js
+Node.addEventListener('tên sự kiện', hàm xử lý);
+```
 
 Trong đó:
 
@@ -14,16 +16,18 @@ Trong đó:
 *   Tên sự kiện: ứng với sự kiện mà bạn muốn nhận như: _click, mousedown, mouseup, mousemove, keydown, keyup, keypress,..._
 *   Hàm xử lý: là hàm được gọi khi sự kiện bạn đăng ký xảy với node trên.
 
-<span style="color: #ff0000;">**Chú ý**</span>: với một sự kiện bạn có thể đăng ký nhiều hàm xử lý. Khi đó, hàm đăng ký trước sẽ được gọi trước. Ví dụ:
+**Chú ý**: với một sự kiện bạn có thể đăng ký nhiều hàm xử lý. Khi đó, hàm đăng ký trước sẽ được gọi trước. Ví dụ:
 
-<pre class="lang:default decode:true">function func1 () {
+```js
+function func1 () {
   console.log('function 1');
 }
 function func2 () {
   console.log('function 2');
 }
 addEventListener('click', func1);
-addEventListener('click', func2);</pre>
+addEventListener('click', func2);
+```
 
 Trong ví dụ trên, tôi đã đăng kí sự kiện _click_ cho d_ocument_ với hai hàm xử lý là _func1_ và _func2_. Từ nay, mỗi khi bạn click chuột trái vào trang web thì hàm _func1_ sẽ được gọi trước, sau đó đến hàm _func2_.
 
@@ -31,11 +35,14 @@ Trong ví dụ trên, tôi đã đăng kí sự kiện _click_ cho d_ocument_ v
 
 Tương tự, để huỷ sự kiện đã đăng ký bạn có thể sử dụng phương thức _**removeEventListener**_ như sau:
 
-<pre class="lang:default decode:true ">Node.removeEventListener('tên sự kiện', hàm xử lý);</pre>
+```js
+Node.removeEventListener('tên sự kiện', hàm xử lý);
+```
 
 Ví dụ:
 
-<pre class="lang:default decode:true">function func1 () {
+```js
+function func1 () {
   console.log('function 1');
 }
 function func2 () {
@@ -44,7 +51,8 @@ function func2 () {
 addEventListener('click', func1);
 addEventListener('click', func2);
 
-removeEventListener('click', func1);</pre>
+removeEventListener('click', func1);
+```
 
 Tiếp theo ví dụ trên, nếu tôi huỷ đăng ký sự kiện _click_ trên _document_ với hàm _func1_ bằng phương thức sau: _removeEventListener('click', func1);_ Thì bây giờ, mỗi khi bạn click chuột trái vào trang web, chỉ có hàm _func2_ được gọi.
 
@@ -99,7 +107,8 @@ Key event là sự kiện khi bạn nhấn vào một key trên bàn phím. Có
 
 Ví dụ:
 
-<pre class="lang:default decode:true">addEventListener("keydown", function(event) {
+```js
+addEventListener("keydown", function(event) {
  console.log("keydown", event.keyCode);
 });
 addEventListener("keyup", function(event) {
@@ -107,17 +116,23 @@ addEventListener("keyup", function(event) {
 });
 addEventListener("keypress", function(event) {
  console.log("keypress", event.keyCode);
-});</pre>
+});
+```
 
-Trong ví dụ này, tôi ghi ra giá trị _keyCode_ của phím được nhấn dựa vào đối tượng _event (keyEvent_ ở đây là giá trị số nguyên của từng phím trong bảng mã Unicode). <span style="color: #ff0000;">**Chú ý:**</span> với sự kiện _keydown_ và _keyup_ thì giá trị sẽ ứng với chữ cái thường, trong khi sự kiện _keypress_ thì ta sẽ có giá trị của chữ cái viết hoa. Tức là nếu bạn nhấn phím 'a' thì kết quả sẽ là:
+Trong ví dụ này, tôi ghi ra giá trị _keyCode_ của phím được nhấn dựa vào đối tượng _event (keyEvent_ ở đây là giá trị số nguyên của từng phím trong bảng mã Unicode). 
 
-<pre class="lang:default decode:true ">keydown 65
+**Chú ý:** với sự kiện _keydown_ và _keyup_ thì giá trị sẽ ứng với chữ cái thường, trong khi sự kiện _keypress_ thì ta sẽ có giá trị của chữ cái viết hoa. Tức là nếu bạn nhấn phím 'a' thì kết quả sẽ là:
+
+```js
+keydown 65
 keypress 97
-keyup 65</pre>
+keyup 65
+```
 
 Ngoài ra bạn có thể xử lý việc nhấn tổ hợp phím như ví dụ sau:
 
-<pre class="lang:default decode:true ">addEventListener("keydown", function(event) {
+```js
+addEventListener("keydown", function(event) {
  if (event.ctrlKey)
    console.log("keydown", "ctrlKey", event.keyCode);
 );
@@ -128,7 +143,8 @@ addEventListener("keydown", function(event) {
 addEventListener("keydown", function(event) {
   if (event.altKey)
     console.log("keydown", "altKey", event.keyCode);
-});</pre>
+});
+```
 
 ### Mouse Event
 

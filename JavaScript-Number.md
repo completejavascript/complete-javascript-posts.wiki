@@ -151,6 +151,7 @@ Thân ái,
 
 **Bản gốc:** [JavaScript Number](https://completejavascript.com/values-types-va-operators-trong-javascript-phan-1/)
 
+**Bài viết cùng chuyên mục:**
   * [Giới thiệu tổng quan về ngôn ngữ lập trình JavaScript](https://completejavascript.com/gioi-thieu-tong-quan-ve-ngon-ngu-lap-trinh-javascript/)
   * [Values, types và operators trong JavaScript – Phần 2](https://completejavascript.com/values-types-va-operators-trong-javascript-phan-2/)
   * [Cấu trúc chương trình trong JavaScript](https://completejavascript.com/cau-truc-chuong-trinh-trong-javascript/)

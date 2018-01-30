@@ -13,3 +13,5 @@ Welcome to the complete-javascript-posts wiki!
       * [JavaScript Nâng cao](https://completejavascript.com/category/javascript/javascript-nang-cao/)
     * [FreeCodeCamp](https://completejavascript.com/category/freecodecamp/)
       * [Basic Front-End](https://completejavascript.com/category/freecodecamp/basic-front-end/)
+  * FreeCodeCamp Projects
+    * [Build a Tribute Page](https://completejavascript.com/lap-trinh-javascript-voi-fcc-build-a-tribute-page/)

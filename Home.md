@@ -1,3 +1,15 @@
 Welcome to the complete-javascript-posts wiki!
 
-About me: [Lam Pham @Complete JavaScript](https://completejavascript.com/gioi-thieu/).
+  * About me: [Lam Pham @Complete JavaScript](https://completejavascript.com/gioi-thieu/).
+  * Categories:
+    * [Ảnh chế vui](https://completejavascript.com/category/anh-che-vui/)
+    * [Blog](https://completejavascript.com/category/blog/)
+      * [Kỹ năng mềm](https://completejavascript.com/category/blog/ky-nang-mem/)
+      * [Lập trình cơ bản](https://completejavascript.com/category/blog/lap-trinh-co-ban/)
+      * [Lập trình và cuộc sống](https://completejavascript.com/category/blog/lap-trinh-va-cuoc-song/)
+      * [Thủ thuật máy tính](https://completejavascript.com/category/blog/thu-thuat-may-tinh/)
+    * [JavaScript](https://completejavascript.com/category/javascript/)
+      * [JavaScript cơ bản](https://completejavascript.com/category/javascript/javascript-co-ban/)
+      * [JavaScript Nâng cao](https://completejavascript.com/category/javascript/javascript-nang-cao/)
+    * [FreeCodeCamp](https://completejavascript.com/category/freecodecamp/)
+      * [Basic Front-End](https://completejavascript.com/category/freecodecamp/basic-front-end/)

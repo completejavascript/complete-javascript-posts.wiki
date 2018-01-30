@@ -1,3 +1,3 @@
 Welcome to the complete-javascript-posts wiki!
 
-Visit me: [Complete JavaScript](https://completejavascript.com).
+About me: [Lam Pham at Complete JavaScript](https://completejavascript.com/gioi-thieu/).

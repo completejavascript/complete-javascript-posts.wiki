@@ -19,6 +19,9 @@
     * [JavaScript cơ bản](https://completejavascript.com/category/javascript/javascript-co-ban/)
     * [JavaScript Nâng cao](https://completejavascript.com/category/javascript/javascript-nang-cao/)
 
+  * [FreeCodeCamp](https://completejavascript.com/category/freecodecamp/)
+    * [Basic Front-End](https://completejavascript.com/category/freecodecamp/basic-front-end/)
+
 # Danh sách bài viết theo chuyên mục
 
 ## JavaScript cơ bản
@@ -48,6 +51,12 @@
 
   * [JavaScript Tint Color – thay đổi màu sắc bức ảnh](https://completejavascript.com/javascript-tint-color-thay-doi-mau-sac-buc-anh/)
   * [JavaScript Web Worker – chạy JavaScript ở background](https://completejavascript.com/javascript-web-worker-javascript-o-background/)
+  * [JavaScript Service Worker cơ bản](https://completejavascript.com/javascript-service-worker-co-ban/)
+  * [Ảnh nine-patch – Scale không vỡ trong JavaScript](https://completejavascript.com/anh-nine-patch-scale-khong-vo-trong-javascript/)
+
+## FreeCodeCamp – Basic Front-End
+
+  * [[Lập trình JavaScript với FCC] Build a Tribute Page](https://completejavascript.com/lap-trinh-javascript-voi-fcc-build-a-tribute-page/)
 
 ## Lập trình cơ bản
 

@@ -26,6 +26,7 @@
   * [JavaScript Web Worker](https://github.com/completejavascript/complete-javascript-posts/wiki/JavaScript-Web-Worker)
   * [JavaScript Service Worker](https://github.com/completejavascript/complete-javascript-posts/wiki/JavaScript-Service-Worker)
   * [JavaScript NinePatch](https://github.com/completejavascript/complete-javascript-posts/wiki/JavaScript-NinePatch)
+  * [JavaScript IndexedDB](https://github.com/completejavascript/complete-javascript-posts/wiki/JavaScript-IndexedDB)
 * [Lập trình cơ bản](https://github.com/completejavascript/complete-javascript-posts/wiki/L%E1%BA%ADp-tr%C3%ACnh-c%C6%A1-b%E1%BA%A3n)
   * [Những ngôn ngữ lập trình nên học năm 2017](https://github.com/completejavascript/complete-javascript-posts/wiki/Nh%E1%BB%AFng-ng%C3%B4n-ng%E1%BB%AF-l%E1%BA%ADp-tr%C3%ACnh-n%C3%AAn-h%E1%BB%8Dc-2017)
   * [Coder, programmer, developer and software engineer](https://github.com/completejavascript/complete-javascript-posts/wiki/Coder,-programmer,-developer-and-software-engineer)

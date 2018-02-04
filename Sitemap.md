@@ -53,6 +53,7 @@
   * [JavaScript Web Worker – chạy JavaScript ở background](https://completejavascript.com/javascript-web-worker-javascript-o-background/)
   * [JavaScript Service Worker cơ bản](https://completejavascript.com/javascript-service-worker-co-ban/)
   * [Ảnh nine-patch – Scale không vỡ trong JavaScript](https://completejavascript.com/anh-nine-patch-scale-khong-vo-trong-javascript/)
+  * [JavaScript IndexedDB – tại sao không?](https://completejavascript.com/javascript-indexeddb-tai-sao-khong)
 
 ## FreeCodeCamp – Basic Front-End
 

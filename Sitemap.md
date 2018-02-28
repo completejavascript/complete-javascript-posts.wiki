@@ -21,6 +21,7 @@
 
   * [FreeCodeCamp](https://completejavascript.com/category/freecodecamp/)
     * [Basic Front-End](https://completejavascript.com/category/freecodecamp/basic-front-end/)
+    * [JavaScript Algorithm](https://completejavascript.com/category/freecodecamp/javascript-algorithm/)
 
 # Danh sách bài viết theo chuyên mục
 
@@ -57,7 +58,11 @@
 
 ## FreeCodeCamp – Basic Front-End
 
-  * [[Lập trình JavaScript với FCC] Build a Tribute Page](https://completejavascript.com/lap-trinh-javascript-voi-fcc-build-a-tribute-page/)
+  * [Lập trình JavaScript với FCC - Build a Tribute Page](https://completejavascript.com/lap-trinh-javascript-voi-fcc-build-a-tribute-page/)
+
+## FreeCodeCamp - JavaScript Algorithm
+
+  * [Lập trình JavaScript với FCC - Basic Algorithm Scripting](https://completejavascript.com/lap-trinh-javascript-voi-fcc-basic-algorithm-scripting/)
 
 ## Lập trình cơ bản
 

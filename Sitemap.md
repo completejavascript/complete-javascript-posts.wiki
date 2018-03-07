@@ -63,6 +63,7 @@
 ## FreeCodeCamp - JavaScript Algorithm
 
   * [Lập trình JavaScript với FCC - Basic Algorithm Scripting](https://completejavascript.com/lap-trinh-javascript-voi-fcc-basic-algorithm-scripting/)
+  * [Lập trình JavaScript với FCC – Intermediate Algorithm Scripting](https://completejavascript.com/lap-trinh-javascript-voi-fcc-intermediate-algorithm-scripting/)
 
 ## Lập trình cơ bản
 

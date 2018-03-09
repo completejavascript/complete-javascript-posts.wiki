@@ -16,3 +16,4 @@ Welcome to the complete-javascript-posts wiki!
       * [JavaScript Algorithm](https://completejavascript.com/category/freecodecamp/javascript-algorithm/)
   * FreeCodeCamp Projects
     * [Build a Tribute Page](https://completejavascript.com/lap-trinh-javascript-voi-fcc-build-a-tribute-page/)
+    * [Build a Personal Portfolio](https://completejavascript.com/lap-trinh-javascript-voi-fcc-personal-portfolio/)

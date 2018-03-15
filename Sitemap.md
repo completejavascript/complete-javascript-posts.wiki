@@ -75,6 +75,7 @@
   * [Top 5 Framework JavaScript mới nhất cho phát triển web và app](https://completejavascript.com/top-5-framework-javascript-moi-nhat-cho-phat-trien-web-va-app/)
   * [Hướng dẫn các câu lệnh Git cơ bản](https://completejavascript.com/huong-dan-cac-cau-lenh-git-co-ban/)
   * [Phân biệt var và let trong JavaScript](https://completejavascript.com/phan-biet-var-va-let-trong-javascript/)
+  * [Gửi email bằng HTML và FormSpree.io](https://completejavascript.com/gui-mail-bang-html-va-formspree-io/)  
 
 ## Thủ thuật máy tính
 

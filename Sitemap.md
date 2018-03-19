@@ -18,6 +18,7 @@
   * [JavaScript](https://completejavascript.com/category/javascript/)
     * [JavaScript cơ bản](https://completejavascript.com/category/javascript/javascript-co-ban/)
     * [JavaScript Nâng cao](https://completejavascript.com/category/javascript/javascript-nang-cao/)
+    * [Thủ thuật JavaScript](https://completejavascript.com/category/javascript/thu-thuat-javascript/)
 
   * [FreeCodeCamp](https://completejavascript.com/category/freecodecamp/)
     * [Basic Front-End](https://completejavascript.com/category/freecodecamp/basic-front-end/)
@@ -55,6 +56,10 @@
   * [JavaScript Service Worker cơ bản](https://completejavascript.com/javascript-service-worker-co-ban/)
   * [Ảnh nine-patch – Scale không vỡ trong JavaScript](https://completejavascript.com/anh-nine-patch-scale-khong-vo-trong-javascript/)
   * [JavaScript IndexedDB – tại sao không?](https://completejavascript.com/javascript-indexeddb-tai-sao-khong)
+
+## Thủ thuật JavaScript
+  
+  * [HTML string sang DOM Node](https://completejavascript.com/html-string-sang-dom-node-voi-domparser/)
 
 ## FreeCodeCamp – Basic Front-End
 

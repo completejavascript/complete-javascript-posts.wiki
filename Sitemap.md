@@ -70,6 +70,9 @@
 
   * [Lập trình JavaScript với FCC - Build a Tribute Page](https://completejavascript.com/lap-trinh-javascript-voi-fcc-build-a-tribute-page/)
   * [Lập trình JavaScript với FCC - Personal Portfolio](https://completejavascript.com/lap-trinh-javascript-voi-fcc-personal-portfolio/)
+
+## FreeCodeCamp – Intermediate Front-End
+
   * [Lập trình JavaScript với FCC – Random Quote Machine](https://completejavascript.com/lap-trinh-javascript-voi-fcc-random-quote-machine/)
 
 ## FreeCodeCamp - JavaScript Algorithm

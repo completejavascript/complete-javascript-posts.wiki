@@ -65,6 +65,7 @@
   * [HTML Template sang DOM Node](https://completejavascript.com/chuyen-html-template-sang-dom-node/)
   * [Mustache Template với jQuery](https://completejavascript.com/mustache-template-voi-jquery/)
   * [Smooth Scrolling trang web với jQuery](https://completejavascript.com/smooth-scrolling-trang-web-voi-jquery/)
+  * [XMLHttpRequest với Promise JavaScript](XMLHttpRequest với Promise JavaScript)
 
 ## FreeCodeCamp – Basic Front-End
 

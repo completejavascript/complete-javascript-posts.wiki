@@ -18,6 +18,7 @@
   * [JavaScript](https://completejavascript.com/category/javascript/)
     * [JavaScript cơ bản](https://completejavascript.com/category/javascript/javascript-co-ban/)
     * [JavaScript Nâng cao](https://completejavascript.com/category/javascript/javascript-nang-cao/)
+    * [Javascript Design Pattern](https://completejavascript.com/category/javascript/javascript-design-pattern/)
     * [Thủ thuật JavaScript](https://completejavascript.com/category/javascript/thu-thuat-javascript/)
 
   * [FreeCodeCamp](https://completejavascript.com/category/freecodecamp/)
@@ -58,6 +59,10 @@
   * [JavaScript Service Worker cơ bản](https://completejavascript.com/javascript-service-worker-co-ban/)
   * [Ảnh nine-patch – Scale không vỡ trong JavaScript](https://completejavascript.com/anh-nine-patch-scale-khong-vo-trong-javascript/)
   * [JavaScript IndexedDB – tại sao không?](https://completejavascript.com/javascript-indexeddb-tai-sao-khong)
+
+## Javascript Design Pattern
+
+  * [JS Pattern #1 – Constructor Pattern](https://completejavascript.com/js-pattern-constructor-pattern/)
 
 ## Thủ thuật JavaScript
   

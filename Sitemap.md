@@ -64,6 +64,7 @@
 
   * [JS Pattern #1 – Constructor Pattern](https://completejavascript.com/js-pattern-constructor-pattern/)
   * [JS Pattern #2 – Module Pattern](https://completejavascript.com/js-pattern-2-module-pattern/)
+  * [JS Pattern #3 – Singleton Pattern](https://completejavascript.com/js-pattern-3-singleton-pattern/)
 
 ## Thủ thuật JavaScript
   

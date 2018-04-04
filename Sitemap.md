@@ -99,6 +99,7 @@
   * [Phân biệt var và let trong JavaScript](https://completejavascript.com/phan-biet-var-va-let-trong-javascript/)
   * [Gửi email bằng HTML và FormSpree.io](https://completejavascript.com/gui-mail-bang-html-va-formspree-io/)  
   * [Thiết kế website responsive với CSS – Menu](https://completejavascript.com/thiet-ke-website-responsive-voi-css-menu/)
+  * [Mã màu logo các thương hiệu nổi tiếng](https://completejavascript.com/ma-mau-logo-cac-thuong-hieu-noi-tieng/)
 
 ## Thủ thuật máy tính
 

@@ -76,6 +76,7 @@
   * [Smooth Scrolling trang web với jQuery](https://completejavascript.com/smooth-scrolling-trang-web-voi-jquery/)
   * [XMLHttpRequest với Promise JavaScript](XMLHttpRequest với Promise JavaScript)
   * [Hai cách lấy vị trí người dùng với JavaScript](https://completejavascript.com/hai-cach-lay-vi-tri-nguoi-dung/)
+  * [3×7 = 21 thủ thuật JavaScript hữu ích](https://completejavascript.com/21-thu-thuat-javascript-huu-ich/)
 
 ## FreeCodeCamp – Basic Front-End
 

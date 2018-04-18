@@ -19,3 +19,5 @@ Welcome to the complete-javascript-posts wiki!
   * FreeCodeCamp Projects
     * [Build a Tribute Page](https://completejavascript.com/lap-trinh-javascript-voi-fcc-build-a-tribute-page/)
     * [Build a Personal Portfolio](https://completejavascript.com/lap-trinh-javascript-voi-fcc-personal-portfolio/)
+    * [Lập trình JavaScript với FCC – Random Quote Machine](https://completejavascript.com/lap-trinh-javascript-voi-fcc-random-quote-machine/)
+    * [Lập trình JavaScript với FCC – Local Weather](https://completejavascript.com/lap-trinh-javascript-voi-fcc-local-weather/)

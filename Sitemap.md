@@ -106,6 +106,7 @@
   * [Thiết kế website responsive với CSS – Menu](https://completejavascript.com/thiet-ke-website-responsive-voi-css-menu/)
   * [Mã màu logo các thương hiệu nổi tiếng](https://completejavascript.com/ma-mau-logo-cac-thuong-hieu-noi-tieng/)
   * [Cách sử dụng hằng số trong ES5 và ES6](https://completejavascript.com/cach-su-dung-hang-so-trong-es5-va-es6/)
+  * [Tạo Google Analytics Plugin cho WordPress](https://completejavascript.com/tao-google-analytics-plugin-cho-wordpress/)
 
 ## Thủ thuật máy tính
 

@@ -88,6 +88,7 @@
 
   * [Lập trình JavaScript với FCC – Random Quote Machine](https://completejavascript.com/lap-trinh-javascript-voi-fcc-random-quote-machine/)
   * [Lập trình JavaScript với FCC – Local Weather](https://completejavascript.com/lap-trinh-javascript-voi-fcc-local-weather/)
+  * [Lập trình JavaScript với FCC – Wikipedia Viewer](https://completejavascript.com/category/freecodecamp/intermediate-front-end/)
 
 ## FreeCodeCamp - JavaScript Algorithm
 

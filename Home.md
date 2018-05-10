@@ -13,6 +13,7 @@ Welcome to the complete-javascript-posts wiki!
       * [JavaScript Nâng cao](https://completejavascript.com/category/javascript/javascript-nang-cao/)
       * [JavaScript Design Pattern](https://completejavascript.com/category/javascript/javascript-design-pattern/)
       * [Thủ thuật JavaScript](https://completejavascript.com/category/javascript/thu-thuat-javascript/)
+      * [Phỏng vấn JavaScript](https://completejavascript.com/category/javascript/phong-van-javascript/)
     * [FreeCodeCamp](https://completejavascript.com/category/freecodecamp/)
       * [Basic Front-End](https://completejavascript.com/category/freecodecamp/basic-front-end/)
       * [JavaScript Algorithm](https://completejavascript.com/category/freecodecamp/javascript-algorithm/)

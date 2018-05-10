@@ -80,6 +80,10 @@
   * [3×7 = 21 thủ thuật JavaScript hữu ích](https://completejavascript.com/21-thu-thuat-javascript-huu-ich/)
   * [Sử dụng ES6 Template String có gì hay?](https://completejavascript.com/su-dung-es6-template-string-co-gi-hay/)
 
+## Phỏng vấn JavaScript
+  
+  * [Xoắn não với phỏng vấn JavaScript 1](Xoắn não với phỏng vấn JavaScript 1)
+
 ## FreeCodeCamp – Basic Front-End
 
   * [Lập trình JavaScript với FCC - Build a Tribute Page](https://completejavascript.com/lap-trinh-javascript-voi-fcc-build-a-tribute-page/)

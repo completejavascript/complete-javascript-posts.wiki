@@ -79,6 +79,7 @@
   * [Hai cách lấy vị trí người dùng với JavaScript](https://completejavascript.com/hai-cach-lay-vi-tri-nguoi-dung/)
   * [3×7 = 21 thủ thuật JavaScript hữu ích](https://completejavascript.com/21-thu-thuat-javascript-huu-ich/)
   * [Sử dụng ES6 Template String có gì hay?](https://completejavascript.com/su-dung-es6-template-string-co-gi-hay/)
+  * [6 cách loại bỏ phần tử lặp trong mảng](https://completejavascript.com/6-cach-loai-bo-phan-tu-lap-trong-mang/)
 
 ## Phỏng vấn JavaScript
   

@@ -86,6 +86,7 @@
   * [Xoắn não với phỏng vấn JavaScript 1](https://completejavascript.com/xoan-nao-voi-phong-van-javascript-1/)
   * [Xoắn não với phỏng vấn JavaScript 2](https://completejavascript.com/xoan-nao-voi-phong-van-javascript-2/)
   * [Xoắn não với phỏng vấn JavaScript 3](https://completejavascript.com/xoan-nao-voi-phong-van-javascript-3/)
+  * [Xoắn não với phỏng vấn JavaScript 4](https://completejavascript.com/xoan-nao-voi-phong-van-javascript-4/)
 
 ## FreeCodeCamp – Basic Front-End
 

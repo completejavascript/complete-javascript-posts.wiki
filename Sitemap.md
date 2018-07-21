@@ -75,11 +75,12 @@
   * [HTML Template sang DOM Node](https://completejavascript.com/chuyen-html-template-sang-dom-node/)
   * [Mustache Template với jQuery](https://completejavascript.com/mustache-template-voi-jquery/)
   * [Smooth Scrolling trang web với jQuery](https://completejavascript.com/smooth-scrolling-trang-web-voi-jquery/)
-  * [XMLHttpRequest với Promise JavaScript](XMLHttpRequest với Promise JavaScript)
+  * [XMLHttpRequest với Promise JavaScript](https://completejavascript.com/xmlhttprequest-voi-promise-javascript/)
   * [Hai cách lấy vị trí người dùng với JavaScript](https://completejavascript.com/hai-cach-lay-vi-tri-nguoi-dung/)
   * [3×7 = 21 thủ thuật JavaScript hữu ích](https://completejavascript.com/21-thu-thuat-javascript-huu-ich/)
   * [Sử dụng ES6 Template String có gì hay?](https://completejavascript.com/su-dung-es6-template-string-co-gi-hay/)
   * [6 cách loại bỏ phần tử lặp trong mảng](https://completejavascript.com/6-cach-loai-bo-phan-tu-lap-trong-mang/)
+  * [2 cách tạo immutable object trong JavaScript](https://completejavascript.com/2-cach-tao-immutable-object-javascript/)
 
 ## Phỏng vấn JavaScript
   

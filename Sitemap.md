@@ -122,6 +122,7 @@
   * [Cách sử dụng hằng số trong ES5 và ES6](https://completejavascript.com/cach-su-dung-hang-so-trong-es5-va-es6/)
   * [Tạo Google Analytics Plugin cho WordPress](https://completejavascript.com/tao-google-analytics-plugin-cho-wordpress/)
   * [Phân biệt arrow function và function trong JavaScript](https://completejavascript.com/phan-biet-arrow-function-va-function-trong-javascript/)
+  * [Tìm hiểu kĩ thuật Method Chaining cơ bản](https://completejavascript.com/tim-hieu-ki-thuat-method-chaining-co-ban/)
 
 ## Thủ thuật máy tính
 

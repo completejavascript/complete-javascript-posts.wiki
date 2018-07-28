@@ -18,7 +18,8 @@
   * [JavaScript](https://completejavascript.com/category/javascript/)
     * [JavaScript cơ bản](https://completejavascript.com/category/javascript/javascript-co-ban/)
     * [JavaScript Nâng cao](https://completejavascript.com/category/javascript/javascript-nang-cao/)
-    * [Javascript Design Pattern](https://completejavascript.com/category/javascript/javascript-design-pattern/)
+    * [JavaScript Design Pattern](https://completejavascript.com/category/javascript/javascript-design-pattern/)
+    * [JavaScript Frameworks](https://completejavascript.com/category/javascript/javascript-frameworks/)
     * [Thủ thuật JavaScript](https://completejavascript.com/category/javascript/thu-thuat-javascript/)
     * [Phỏng vấn JavaScript](https://completejavascript.com/category/javascript/phong-van-javascript/)
 
@@ -68,6 +69,10 @@
   * [JS Pattern #2 – Module Pattern](https://completejavascript.com/js-pattern-2-module-pattern/)
   * [JS Pattern #3 – Singleton Pattern](https://completejavascript.com/js-pattern-3-singleton-pattern/)
   * [JS Pattern #4 – PubSub Pattern](https://completejavascript.com/js-pattern-4-pubsub-pattern/)
+
+## JavaScript Frameworks
+
+  * [Lầm tưởng tai hại về React](https://completejavascript.com/lam-tuong-tai-hai-ve-react/)
 
 ## Thủ thuật JavaScript
   

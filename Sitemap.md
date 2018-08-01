@@ -86,6 +86,7 @@
   * [Sử dụng ES6 Template String có gì hay?](https://completejavascript.com/su-dung-es6-template-string-co-gi-hay/)
   * [6 cách loại bỏ phần tử lặp trong mảng](https://completejavascript.com/6-cach-loai-bo-phan-tu-lap-trong-mang/)
   * [2 cách tạo immutable object trong JavaScript](https://completejavascript.com/2-cach-tao-immutable-object-javascript/)
+  * [Triển khai thuật toán Undo-Redo trong JavaScript](https://completejavascript.com/trien-khai-thuat-toan-undo-redo-trong-javascript/)
 
 ## Phỏng vấn JavaScript
   

@@ -136,6 +136,7 @@
   * [Cách cài đặt và gỡ một gói phần mềm trên Ubuntu](https://completejavascript.com/cach-cai-dat-va-go-mot-goi-phan-mem-tren-ubuntu/)
   * [Hướng dẫn tìm hiểu FFmpeg cơ bản](https://completejavascript.com/huong-dan-tim-hieu-ffmpeg-co-ban/)
   * [Hướng dẫn lấy ảnh thumbnail của video trên youtube](https://completejavascript.com/lay-anh-thumbnail-cua-video-tren-youtube/)
+  * [Các câu lệnh thường dùng trên CMD – Windows](https://completejavascript.com/cac-cau-lenh-thuong-dung-tren-cmd-windows/)
 
 ## Lập trình và cuộc sống
 

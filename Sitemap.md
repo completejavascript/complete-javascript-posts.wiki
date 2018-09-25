@@ -130,6 +130,7 @@
   * [Tạo Google Analytics Plugin cho WordPress](https://completejavascript.com/tao-google-analytics-plugin-cho-wordpress/)
   * [Phân biệt arrow function và function trong JavaScript](https://completejavascript.com/phan-biet-arrow-function-va-function-trong-javascript/)
   * [Tìm hiểu kĩ thuật Method Chaining cơ bản](https://completejavascript.com/tim-hieu-ki-thuat-method-chaining-co-ban/)
+  * [Mình đã làm sạch website WordPress như thế nào?](https://completejavascript.com/lam-sach-website-wordpress-nhu-the-nao/)
 
 ## Thủ thuật máy tính
 

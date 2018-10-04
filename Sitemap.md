@@ -90,6 +90,7 @@
   * [2 cách tạo immutable object trong JavaScript](https://completejavascript.com/2-cach-tao-immutable-object-javascript/)
   * [Triển khai thuật toán Undo-Redo trong JavaScript](https://completejavascript.com/trien-khai-thuat-toan-undo-redo-trong-javascript/)
   * [Triển khai Lazy Loading Image với ES6 và CSS](https://completejavascript.com/trien-khai-lazy-loading-image-voi-es6-va-css/)
+  * [Chuyển ảnh động GIF thành video](https://completejavascript.com/chuyen-anh-dong-gif-thanh-video/)
 
 ## Phỏng vấn JavaScript
   

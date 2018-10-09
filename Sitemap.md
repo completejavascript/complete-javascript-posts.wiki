@@ -75,6 +75,7 @@
   * [Lầm tưởng tai hại về React](https://completejavascript.com/lam-tuong-tai-hai-ve-react/)
   * [Tạo và deploy ứng dụng React lên Github Pages](https://completejavascript.com/deploy-ung-dung-react-len-github-pages/)
   * [Triển khai Lazy Loading Image trong React](https://completejavascript.com/trien-khai-lazy-loading-image-trong-react/)
+  * [Tạo trang blog với Gatsby.js﻿](https://completejavascript.com/tao-trang-blog-voi-gatsby-js/)
 
 ## Thủ thuật JavaScript
   

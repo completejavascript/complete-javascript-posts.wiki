@@ -53,6 +53,7 @@
   * [Cơ bản về DOM JavaScript](https://completejavascript.com/co-ban-ve-dom-javascript/)
   * [Xử lý một số Event JavaScript cơ bản](https://completejavascript.com/xu-ly-mot-event-javascript-co-ban/)
   * [XMLHttpRequest – Tạo HTTP request đến server trong JavaScript](https://completejavascript.com/xmlhttprequest-tao-http-request-den-server-trong-javascript/)
+  * [Bạn biết gì về Set trong JavaScript?](https://completejavascript.com/ban-biet-gi-ve-set-trong-javascript/)
 
 ## JavaScript Nâng cao
 

@@ -145,6 +145,7 @@
   * [Hướng dẫn tìm hiểu FFmpeg cơ bản](https://completejavascript.com/huong-dan-tim-hieu-ffmpeg-co-ban/)
   * [Hướng dẫn lấy ảnh thumbnail của video trên youtube](https://completejavascript.com/lay-anh-thumbnail-cua-video-tren-youtube/)
   * [Các câu lệnh thường dùng trên CMD – Windows](https://completejavascript.com/cac-cau-lenh-thuong-dung-tren-cmd-windows/)
+  * [Tạo bộ dữ liệu từ điển dạng text từ StarDict](https://completejavascript.com/tao-bo-du-lieu-tu-dien-dang-text-tu-stardict/)
 
 ## Lập trình và cuộc sống
 

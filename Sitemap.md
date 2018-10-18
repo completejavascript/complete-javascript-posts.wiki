@@ -54,6 +54,7 @@
   * [Xử lý một số Event JavaScript cơ bản](https://completejavascript.com/xu-ly-mot-event-javascript-co-ban/)
   * [XMLHttpRequest – Tạo HTTP request đến server trong JavaScript](https://completejavascript.com/xmlhttprequest-tao-http-request-den-server-trong-javascript/)
   * [Bạn biết gì về Set trong JavaScript?](https://completejavascript.com/ban-biet-gi-ve-set-trong-javascript/)
+  * [Map trong JavaScript thì sao?](https://completejavascript.com/map-trong-javascript-thi-sao/)
 
 ## JavaScript Nâng cao
 

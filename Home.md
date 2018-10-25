@@ -95,6 +95,7 @@ Dưới đây là sơ đồ trang web của mình dạng HTML, bao gồm: danh s
 *   [Bạn biết gì về Set trong JavaScript?](https://completejavascript.com/ban-biet-gi-ve-set-trong-javascript/)
 *   [Map trong JavaScript thì sao?](https://completejavascript.com/map-trong-javascript-thi-sao/)
 *   [So sánh Map với Object trong JavaScript](https://completejavascript.com/so-sanh-map-voi-object-trong-javascript/)
+*   [Tạo Dark Theme với CSS Variable](https://completejavascript.com/tao-dark-theme-voi-css-variable/)
 
 ### Javascript cơ bản
 
@@ -196,6 +197,7 @@ Dưới đây là sơ đồ trang web của mình dạng HTML, bao gồm: danh s
 *   [Tìm hiểu kĩ thuật Method Chaining cơ bản](https://completejavascript.com/tim-hieu-ki-thuat-method-chaining-co-ban/)
 *   [Triển khai thuật toán Undo-Redo trong JavaScript](https://completejavascript.com/trien-khai-thuat-toan-undo-redo-trong-javascript/)
 *   [Triển khai Lazy Loading Image với ES6 và CSS](https://completejavascript.com/trien-khai-lazy-loading-image-voi-es6-va-css/)
+*   [Tạo Dark Theme với CSS Variable](https://completejavascript.com/tao-dark-theme-voi-css-variable/)
 
 ### Thủ thuật máy tính
 

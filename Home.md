@@ -220,3 +220,4 @@ Dưới đây là sơ đồ trang web của mình dạng HTML, bao gồm: danh s
 *   [Triển khai Lazy Loading Image trong React](https://completejavascript.com/trien-khai-lazy-loading-image-trong-react/)
 *   [Tạo trang blog với Gatsby.js](https://completejavascript.com/tao-trang-blog-voi-gatsby-js/)
 *   [Một số plugin Gatsby.js hay dùng](https://completejavascript.com/mot-so-plugin-gatsby-js-hay-dung/)
+*   [Học React qua ví dụ #1: Slideshow](https://completejavascript.com/hoc-react-qua-vi-du-1-slideshow/)

@@ -209,6 +209,7 @@ Dưới đây là sơ đồ trang web của mình dạng HTML, bao gồm: danh s
 *   [Các câu lệnh thường dùng trên CMD – Windows](https://completejavascript.com/cac-cau-lenh-thuong-dung-tren-cmd-windows/)
 *   [Chuyển ảnh động GIF thành video](https://completejavascript.com/chuyen-anh-dong-gif-thanh-video/)
 *   [Tạo bộ dữ liệu từ điển dạng text từ StarDict](https://completejavascript.com/tao-bo-du-lieu-tu-dien-dang-text-tu-stardict/)
+*   [Hướng dẫn tìm hiểu Node.js cơ bản](https://completejavascript.com/huong-dan-tim-hieu-node-js-co-ban/)
 
 ### Thư viện và Framework JavaScript
 

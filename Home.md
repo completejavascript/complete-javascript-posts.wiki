@@ -210,6 +210,7 @@ Dưới đây là sơ đồ trang web của mình dạng HTML, bao gồm: danh s
 *   [Chuyển ảnh động GIF thành video](https://completejavascript.com/chuyen-anh-dong-gif-thanh-video/)
 *   [Tạo bộ dữ liệu từ điển dạng text từ StarDict](https://completejavascript.com/tao-bo-du-lieu-tu-dien-dang-text-tu-stardict/)
 *   [Hướng dẫn tìm hiểu Node.js cơ bản](https://completejavascript.com/huong-dan-tim-hieu-node-js-co-ban/)
+*   [Cài đặt MongoDB trên Windows mới nhất](https://completejavascript.com/cai-dat-mongodb-tren-windows-moi-nhat/)
 
 ### Thư viện và Framework JavaScript
 

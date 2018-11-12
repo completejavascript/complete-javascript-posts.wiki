@@ -227,3 +227,4 @@ Dưới đây là sơ đồ trang web của mình dạng HTML, bao gồm: danh s
 *   [Tìm hiểu React Component Lifecycle](https://completejavascript.com/tim-hieu-react-component-lifecycle/)
 *   [Học React qua ví dụ #3: Modal Image](https://completejavascript.com/hoc-react-qua-vi-du-3-modal-image/)
 *   [Học React qua ví dụ #4: Lightbox](https://completejavascript.com/hoc-react-qua-vi-du-4-lightbox/)
+*   [Học React qua ví dụ #5: Tab Gallery](https://completejavascript.com/hoc-react-qua-vi-du-5-tab-gallery/)

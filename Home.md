@@ -127,6 +127,7 @@ Dưới đây là sơ đồ trang web của mình dạng HTML, bao gồm: danh s
 *   [Triển khai Lazy Loading Image với ES6 và CSS](https://completejavascript.com/trien-khai-lazy-loading-image-voi-es6-va-css/)
 *   [Tạo Dark Theme với CSS Variable](https://completejavascript.com/tao-dark-theme-voi-css-variable/)
 *   [Triển khai Stack trong JavaScript với Array, Object hay Map](https://completejavascript.com/category/javascript/thu-thuat-javascript/)
+*   [Giao tiếp với clipboard sử dụng execCommand](https://completejavascript.com/giao-tiep-voi-clipboard-su-dung-execcommand/)
 
 ### Thủ thuật máy tính
 

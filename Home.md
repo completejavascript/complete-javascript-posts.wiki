@@ -128,6 +128,7 @@ Dưới đây là sơ đồ trang web của mình dạng HTML, bao gồm: danh s
 *   [Tạo Dark Theme với CSS Variable](https://completejavascript.com/tao-dark-theme-voi-css-variable/)
 *   [Triển khai Stack trong JavaScript với Array, Object hay Map](https://completejavascript.com/category/javascript/thu-thuat-javascript/)
 *   [Giao tiếp với clipboard sử dụng execCommand](https://completejavascript.com/giao-tiep-voi-clipboard-su-dung-execcommand/)
+*   [Triển khai Queue trong JavaScript](https://completejavascript.com/trien-khai-queue-trong-javascript/)
 
 ### Thủ thuật máy tính
 

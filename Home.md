@@ -160,3 +160,4 @@ Dưới đây là sơ đồ trang web của mình dạng HTML, bao gồm: danh s
 *   [Học React qua ví dụ #5: Tab Gallery](https://completejavascript.com/hoc-react-qua-vi-du-5-tab-gallery/)
 *   [LocalForage: giải pháp hoàn hảo cho IndexedDB](https://completejavascript.com/localforage-giai-phap-hoan-hao-indexeddb/)
 *   [Học React qua ví dụ #6: Tab Content](https://completejavascript.com/hoc-react-qua-vi-du-6-tab-content/)
+*   [Học React qua ví dụ #7: Collapsible Content](https://completejavascript.com/hoc-react-qua-vi-du-7-collapsible-content/)

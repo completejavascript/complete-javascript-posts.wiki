@@ -163,3 +163,4 @@ Dưới đây là sơ đồ trang web của mình dạng HTML, bao gồm: danh s
 *   [Học React qua ví dụ #7: Collapsible Content](https://completejavascript.com/hoc-react-qua-vi-du-7-collapsible-content/)
 *   [Học React qua ví dụ #8: Draggable Element](https://completejavascript.com/hoc-react-qua-vi-du-8-draggable-element/)
 *   [Học React qua ví dụ #9: Draggable Note](https://completejavascript.com/hoc-react-qua-vi-du-9-draggable-note/)
+*   [Học React qua ví dụ #10: Sticky Notes](https://completejavascript.com/hoc-react-qua-vi-du-10-sticky-notes/)

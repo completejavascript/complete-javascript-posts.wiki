@@ -82,6 +82,7 @@ Dưới đây là sơ đồ trang web của mình dạng HTML, bao gồm: danh s
 *   [Tạo Google Analytics Plugin cho WordPress](https://completejavascript.com/tao-google-analytics-plugin-cho-wordpress/)
 *   [Mình đã làm sạch website WordPress như thế nào?](https://completejavascript.com/lam-sach-website-wordpress-nhu-the-nao/)
 *   [Tối ưu Font Awesome với IcoMoon](https://completejavascript.com/toi-uu-font-awesome-voi-icomoon/)
+*   [Tổng hợp một số trường hợp với Git](https://completejavascript.com/tong-hop-mot-so-truong-hop-voi-git)
 
 ### Lập trình và cuộc sống
 

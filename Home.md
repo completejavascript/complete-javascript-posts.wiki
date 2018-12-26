@@ -130,6 +130,7 @@ Dưới đây là sơ đồ trang web của mình dạng HTML, bao gồm: danh s
 *   [Triển khai Stack trong JavaScript với Array, Object hay Map](https://completejavascript.com/category/javascript/thu-thuat-javascript/)
 *   [Giao tiếp với clipboard sử dụng execCommand](https://completejavascript.com/giao-tiep-voi-clipboard-su-dung-execcommand/)
 *   [Triển khai Queue trong JavaScript](https://completejavascript.com/trien-khai-queue-trong-javascript/)
+*   [Remove item in Array JavaScript](https://completejavascript.com/remove-item-in-array-javascript/)
 
 ### Thủ thuật máy tính
 

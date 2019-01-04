@@ -131,6 +131,7 @@ Dưới đây là sơ đồ trang web của mình dạng HTML, bao gồm: danh s
 *   [Giao tiếp với clipboard sử dụng execCommand](https://completejavascript.com/giao-tiep-voi-clipboard-su-dung-execcommand/)
 *   [Triển khai Queue trong JavaScript](https://completejavascript.com/trien-khai-queue-trong-javascript/)
 *   [Remove item in Array JavaScript](https://completejavascript.com/remove-item-in-array-javascript/)
+*   [Convert IPv4 sang Decimal và ngược lại](https://completejavascript.com/convert-ipv4-sang-decimal-va-nguoc-lai/)
 
 ### Thủ thuật máy tính
 

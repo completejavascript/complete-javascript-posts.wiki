@@ -106,6 +106,7 @@ Dưới đây là sơ đồ trang web của mình dạng HTML, bao gồm: danh s
 *   [Xoắn não với phỏng vấn JavaScript 4](https://completejavascript.com/xoan-nao-voi-phong-van-javascript-4/)
 *   [Xoắn não với phỏng vấn JavaScript 5](https://completejavascript.com/xoan-nao-voi-phong-van-javascript-5/)
 *   [Xoắn não với phỏng vấn JavaScript 6](https://completejavascript.com/xoan-nao-voi-phong-van-javascript-6/)
+*   [Xoắn não với phỏng vấn JavaScript 7](https://completejavascript.com/xoan-nao-voi-phong-van-javascript-7/)
 
 ### Thủ thuật JavaScript
 

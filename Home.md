@@ -54,6 +54,7 @@ Dưới đây là sơ đồ trang web của mình dạng HTML, bao gồm: danh s
 *   [Bạn biết gì về Set trong JavaScript?](https://completejavascript.com/ban-biet-gi-ve-set-trong-javascript/)
 *   [Map trong JavaScript thì sao?](https://completejavascript.com/map-trong-javascript-thi-sao/)
 *   [So sánh Map với Object trong JavaScript](https://completejavascript.com/so-sanh-map-voi-object-trong-javascript/)
+*   [Destructuring Assignment trong JavaScript](https://completejavascript.com/destructuring-assignment-trong-javascript/)
 
 ### JavaScript Design Pattern
 

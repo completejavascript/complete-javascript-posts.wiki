@@ -55,6 +55,7 @@ Dưới đây là sơ đồ trang web của mình dạng HTML, bao gồm: danh s
 *   [Map trong JavaScript thì sao?](https://completejavascript.com/map-trong-javascript-thi-sao/)
 *   [So sánh Map với Object trong JavaScript](https://completejavascript.com/so-sanh-map-voi-object-trong-javascript/)
 *   [Destructuring Assignment trong JavaScript](https://completejavascript.com/destructuring-assignment-trong-javascript/)
+*   [Xử lý bất đồng bộ với callback, promise, async/await](https://completejavascript.com/xu-ly-bat-dong-bo-callback-promise-async-await/)
 
 ### JavaScript Design Pattern
 

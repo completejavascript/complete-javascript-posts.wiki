@@ -140,6 +140,7 @@ Dưới đây là sơ đồ trang web của mình dạng HTML, bao gồm: danh s
 *   [Kết thúc sớm Promise chaining trong JavaScript]
 (https://completejavascript.com/ket-thuc-som-promise-chaining-trong-javascript/)
 *   [Một số biểu thức chính quy RegExp hay](https://completejavascript.com/mot-so-bieu-thuc-chinh-quy-regexp-hay/)
+*   [Một vài ứng dụng của Reduce trong JavaScript](https://completejavascript.com/ung-dung-cua-reduce-javascript/)
 
 ### Thủ thuật máy tính
 

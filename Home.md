@@ -141,6 +141,7 @@ Dưới đây là sơ đồ trang web của mình dạng HTML, bao gồm: danh s
 (https://completejavascript.com/ket-thuc-som-promise-chaining-trong-javascript/)
 *   [Một số biểu thức chính quy RegExp hay](https://completejavascript.com/mot-so-bieu-thuc-chinh-quy-regexp-hay/)
 *   [Một vài ứng dụng của Reduce trong JavaScript](https://completejavascript.com/ung-dung-cua-reduce-javascript/)
+*   [Một số thủ thuật sử dụng console hiệu quả](https://completejavascript.com/thu-thuat-su-dung-console-hieu-qua/)
 
 ### Thủ thuật máy tính
 

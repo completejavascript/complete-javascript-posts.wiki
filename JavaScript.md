@@ -1,0 +1,189 @@
+<p class="container">
+Tổng hợp tất cả những kiến thức liên quan đến ngôn ngữ lập trình JavaScript từ cơ bản (biến, kiểu dữ liệu, array, object, hàm,...) đến nâng cao (lập trình hướng đối tượng, design pattern, cách giao tiếp với server...), cách JavaScript làm việc với trình duyệt, web API và một số ví dụ thực tế...
+</p>
+
+<div class="section-wrapper">
+<section class="container">
+
+## Ngôn ngữ lập trình JavaScript
+
+Phần này bao gồm tất cả những thành phần liên quan đến ngôn ngữ lập trình JavaScript như: các kiểu dữ liệu, biến, biểu thức, vòng lặp, hàm, array, object, class,...
+
+### Kiến thức tổng quan
+
+- [JavaScript là gì?](https://completejavascript.com/javascript-la-gi)
+- [IDE là gì?](https://completejavascript.com/ide-la-gi)
+- [Dev Tools là gì?](https://completejavascript.com/dev-tools-la-gi)
+
+### JavaScript cơ bản
+
+- [Chương trình đầu tiên](https://completejavascript.com/chuong-trinh-javascript-dau-tien)
+- [Câu lệnh](https://completejavascript.com/cau-lenh-trong-javascript)
+- [Use strict trong JS](https://completejavascript.com/use-strict-trong-js)
+- [Giá trị, kiểu dữ liệu (number)](https://completejavascript.com/values-types-va-operators-trong-javascript-phan-1)
+- [Kiểu dữ liệu (string, boolean) và các toán tử](https://completejavascript.com/values-types-va-operators-trong-javascript-phan-2)
+- [Biểu thức, câu lệnh, biến số, điều kiện rẽ nhánh, vòng lặp](https://completejavascript.com/cau-truc-chuong-trinh-trong-javascript)
+- [Cơ bản về hàm - functions](https://completejavascript.com/tim-hieu-function-javascript)
+- [Một số lỗi ở Strict mode](https://completejavascript.com/mot-so-loi-khi-su-dung-strict-mode-javascript)
+- [Phân biệt var và let](https://completejavascript.com/phan-biet-var-va-let-trong-javascript)
+- [Hằng số trong ES5 và ES6](https://completejavascript.com/cach-su-dung-hang-so-trong-es5-va-es6)
+- [ES6 template string](https://completejavascript.com/su-dung-es6-template-string-co-gi-hay)
+- [Destructuring Assignment](https://completejavascript.com/destructuring-assignment-trong-javascript)
+- [Tagged template ES6](https://completejavascript.com/tagged-template-es6-la-gi)
+
+### Các kiểu dữ liệu
+
+- [Arrays](https://completejavascript.com/javascript-array-co-ban)
+- [Sắp xếp mảng](https://completejavascript.com/array-sorting-van-de-muon-thuo)
+- [Sắp xếp mảng Tiếng Việt](https://completejavascript.com/sap-xep-tieng-viet-javascript)
+- [forEach và các phương thức duyệt mảng](https://completejavascript.com/javascript-foreach-la-cai-quai-gi)
+- [Objects](https://completejavascript.com/javascript-object-last-but-not-least)
+- [JSON](https://completejavascript.com/tim-hieu-ve-json-trong-javascript)
+- [Kiểm tra empty object](https://completejavascript.com/kiem-tra-empty-object-trong-javascript)
+- [Immutable object - đối tượng bất biến](https://completejavascript.com/2-cach-tao-immutable-object-javascript)
+- [Set](https://completejavascript.com/ban-biet-gi-ve-set-trong-javascript)
+- [Map](https://completejavascript.com/map-trong-javascript-thi-sao)
+- [So sánh Map và Object](https://completejavascript.com/so-sanh-map-voi-object-trong-javascript)
+- [Symbol](https://completejavascript.com/tim-hieu-ve-symbol-trong-javascript)
+- [Ứng dụng reduce trong mảng](https://completejavascript.com/ung-dung-cua-reduce-javascript)
+
+### Lập trình hướng đối tượng
+
+- [Hướng đối tượng hay dựa trên đối tượng?](https://completejavascript.com/lap-trinh-huong-doi-tuong-voi-javascript)
+- [Các khía cạnh lập trình hướng đối tượng](https://completejavascript.com/cac-khia-canh-lap-trinh-huong-doi-tuong-trong-javascript)
+- [Các cách kế thừa cơ bản](https://completejavascript.com/ke-thua-co-ban-trong-javascript)
+
+### Kiến thức nâng cao về hàm
+
+- [Phân biệt call, apply và bind](https://completejavascript.com/phan-biet-call-apply-va-bind-trong-javascript)
+- [Closures](https://completejavascript.com/tim-hieu-javascript-closures)
+- [Phân biệt arrow function và function](https://completejavascript.com/phan-biet-arrow-function-va-function-trong-javascript)
+
+### Callback, Promise, async/await
+
+- [Bất đồng bộ với callback, promise, async/await](https://completejavascript.com/xu-ly-bat-dong-bo-callback-promise-async-await)
+- [Kết thúc Promise chaining](https://completejavascript.com/ket-thuc-som-promise-chaining-trong-javascript)
+- [Bất đồng bộ song song hay tuần tự?](https://completejavascript.com/xu-ly-bat-dong-bo-song-song-tuan-tu)
+
+### ES6 Modules
+
+- [ES6 Modules trên trình duyệt](https://completejavascript.com/su-dung-es-modules-tren-trinh-duyet)
+
+### Kiểm thử và đảm bảo chất lượng code
+
+- [Bug và debug](https://completejavascript.com/debug-javascript-de-hay-kho)
+- [Sử dụng console hiệu quả](https://completejavascript.com/thu-thuat-su-dung-console-hieu-qua)
+
+### Regular Expression
+
+- [Tìm hiểu Regex JavaScript](https://completejavascript.com/tim-hieu-regular-expression-javascript)
+- [Một số biểu thức RegExp hay](https://completejavascript.com/mot-so-bieu-thuc-chinh-quy-regexp-hay)
+
+</section>
+</div>
+
+<div class="section-wrapper below">
+<section class="container">
+
+## JavaScript với trình duyệt
+
+Phần này bao gồm những bài viết về cách JavaScript làm việc với trình duyệt như: cách tạo ra các phần tử, bắt sự kiện, lưu dữ liệu vào storage trình duyệt,...
+
+### DOM
+
+- [DOM là gì?](https://completejavascript.com/co-ban-ve-dom-javascript)
+- [Một số event JavaScript](https://completejavascript.com/xu-ly-mot-event-javascript-co-ban)
+- [DOMParser](https://completejavascript.com/html-string-sang-dom-node-voi-domparser)
+- [HTML Template sang DOM](https://completejavascript.com/chuyen-html-template-sang-dom-node)
+- [Clipboard với execCommand](https://completejavascript.com/giao-tiep-voi-clipboard-su-dung-execcommand)
+
+### Network requests
+
+- [XMLHttpRequest](https://completejavascript.com/xmlhttprequest-tao-http-request-den-server-trong-javascript)
+- [XMLHttpRequest với Promise](https://completejavascript.com/xmlhttprequest-voi-promise-javascript)
+
+### Lưu trữ dữ liệu
+
+- [IndexedDB](https://completejavascript.com/javascript-indexeddb-tai-sao-khong)
+- [LocalForage thay cho IndexedDB](https://completejavascript.com/localforage-giai-phap-hoan-hao-indexeddb)
+- [Cookie](https://completejavascript.com/tim-hieu-ve-http-cookie-voi-javascript)
+
+### JavaScript Worker
+
+- [Web Worker API](https://completejavascript.com/javascript-web-worker-javascript-o-background)
+- [Service Worker](https://completejavascript.com/javascript-service-worker-co-ban)
+
+</section>
+</div>
+
+<div class="section-wrapper below">
+<section class="container">
+
+## Một số kiến thức khác về JavaScript
+
+Phần này bao gồm những thủ thuật, tips & tricks, design pattern, những kiến thức ít được chia sẻ về JavaScript và một số bài toán thực tế.
+
+### Thủ thuật JavaScript
+
+- [21 thủ thuật JavaScript](https://completejavascript.com/21-thu-thuat-javascript-huu-ich)
+- [6 cách loại bỏ phần tử lặp trong mảng](https://completejavascript.com/6-cach-loai-bo-phan-tu-lap-trong-mang)
+- [Remove item in Array](https://completejavascript.com/remove-item-in-array-javascript)
+- [Convert IPv4 sang Decimal và ngược lại](https://completejavascript.com/convert-ipv4-sang-decimal-va-nguoc-lai)
+- [Tạo số ngẫu nhiên và ứng dụng](https://completejavascript.com/tao-so-ngau-nhien-trong-javascript)
+- [Bắt buộc truyền tham số vào hàm](https://completejavascript.com/lam-sao-bat-buoc-truyen-tham-so-vao-ham)
+
+### Bài toán thực tế
+
+- [JavaScript Tint Color](https://completejavascript.com/javascript-tint-color-thay-doi-mau-sac-buc-anh)
+- [Xử lý ảnh Nine-Patch](https://completejavascript.com/anh-nine-patch-scale-khong-vo-trong-javascript)
+- [Triển khai Undo-Redo](https://completejavascript.com/trien-khai-thuat-toan-undo-redo-trong-javascript)
+- [Triển khai Stack](https://completejavascript.com/trien-khai-stack-trong-javascript-voi-array-object-hay-map)
+- [Triển khai Queue](https://completejavascript.com/trien-khai-queue-trong-javascript)
+
+### Design Pattern
+
+- [Constructor Pattern](https://completejavascript.com/js-pattern-constructor-pattern)
+- [Module Pattern](https://completejavascript.com/js-pattern-2-module-pattern)
+- [Singleton Pattern](https://completejavascript.com/js-pattern-3-singleton-pattern)
+- [PubSub Pattern](https://completejavascript.com/js-pattern-4-pubsub-pattern)
+- [Method Chaining](https://completejavascript.com/tim-hieu-ki-thuat-method-chaining-co-ban)
+
+### Thuật toán
+
+- [Thuật toán cơ bản](https://completejavascript.com/lap-trinh-javascript-voi-fcc-basic-algorithm-scripting)
+- [Thuật toán nâng cao](https://completejavascript.com/lap-trinh-javascript-voi-fcc-intermediate-algorithm-scripting)
+
+### Tutorials
+
+- [Tribute Page](https://completejavascript.com/lap-trinh-javascript-voi-fcc-build-a-tribute-page)
+- [Portfolio cá nhân](https://completejavascript.com/lap-trinh-javascript-voi-fcc-personal-portfolio)
+- [Random Quote Machine](https://completejavascript.com/lap-trinh-javascript-voi-fcc-random-quote-machine)
+- [Ứng dụng thời tiết](https://completejavascript.com/lap-trinh-javascript-voi-fcc-local-weather)
+- [Wikipedia Viewer](https://completejavascript.com/lap-trinh-javascript-voi-fcc-wikipedia-viewer)
+- [Twitch TV client](https://completejavascript.com/lap-trinh-javascript-voi-fcc-twitch-tv-json-api)
+- [Mustache Template với jQuery](https://completejavascript.com/mustache-template-voi-jquery)
+- [Smooth Scrolling với jQuery](https://completejavascript.com/smooth-scrolling-trang-web-voi-jquery)
+- [Triển khai Lazy Loading Image với ES6 và CSS](https://completejavascript.com/trien-khai-lazy-loading-image-voi-es6-va-css)
+- [Menu Responsive](https://completejavascript.com/thiet-ke-website-responsive-voi-css-menu)
+- [Lấy vị trí với Geolocation API và ipinfo.io](https://completejavascript.com/hai-cach-lay-vi-tri-nguoi-dung)
+
+### Một số bài viết hữu ích khác
+
+- [Gửi email bằng HTML và Formspree.io](https://completejavascript.com/gui-mail-bang-html-va-formspree-io)
+- [Dark theme với CSS variable](https://completejavascript.com/tao-dark-theme-voi-css-variable)
+- [Tối ưu FontAwesome với IcoMoon](https://completejavascript.com/toi-uu-font-awesome-voi-icomoon)
+
+### JavaScript Quiz
+
+- [Quiz phần 1](https://completejavascript.com/xoan-nao-voi-phong-van-javascript-1)
+- [Quiz phần 2](https://completejavascript.com/xoan-nao-voi-phong-van-javascript-2)
+- [Quiz phần 3](https://completejavascript.com/xoan-nao-voi-phong-van-javascript-3)
+- [Quiz phần 4](https://completejavascript.com/xoan-nao-voi-phong-van-javascript-4)
+- [Quiz phần 5](https://completejavascript.com/xoan-nao-voi-phong-van-javascript-5)
+- [Quiz phần 6](https://completejavascript.com/xoan-nao-voi-phong-van-javascript-6)
+- [Quiz phần 7](https://completejavascript.com/xoan-nao-voi-phong-van-javascript-7)
+- [Quiz phần 8](https://completejavascript.com/xoan-nao-voi-phong-van-javascript-8)
+- [Quiz phần 9](https://completejavascript.com/xoan-nao-voi-phong-van-javascript-9)
+
+</section>
+</div>

@@ -18,11 +18,13 @@ Phần này bao gồm tất cả những thành phần liên quan đến ngôn n
 ### JavaScript cơ bản
 
 - [Chương trình đầu tiên](https://completejavascript.com/chuong-trinh-javascript-dau-tien)
-- [Câu lệnh](https://completejavascript.com/cau-lenh-trong-javascript)
+- [Câu lệnh và chú thích code](https://completejavascript.com/cau-lenh-trong-javascript)
 - [Use strict trong JS](https://completejavascript.com/use-strict-trong-js)
+- [Biến là gì?](https://completejavascript.com/bien-la-gi-bien-trong-javascript)
+- [Hằng là gì?](https://completejavascript.com/hang-la-gi-hang-trong-javascript)
 - [Giá trị, kiểu dữ liệu (number)](https://completejavascript.com/values-types-va-operators-trong-javascript-phan-1)
 - [Kiểu dữ liệu (string, boolean) và các toán tử](https://completejavascript.com/values-types-va-operators-trong-javascript-phan-2)
-- [Biểu thức, câu lệnh, biến số, điều kiện rẽ nhánh, vòng lặp](https://completejavascript.com/cau-truc-chuong-trinh-trong-javascript)
+- [Biểu thức, điều kiện rẽ nhánh, vòng lặp](https://completejavascript.com/cau-truc-chuong-trinh-trong-javascript)
 - [Cơ bản về hàm - functions](https://completejavascript.com/tim-hieu-function-javascript)
 - [Một số lỗi ở Strict mode](https://completejavascript.com/mot-so-loi-khi-su-dung-strict-mode-javascript)
 - [Phân biệt var và let](https://completejavascript.com/phan-biet-var-va-let-trong-javascript)
@@ -148,27 +150,24 @@ Phần này bao gồm những thủ thuật, tips & tricks, design pattern, nh�
 - [PubSub Pattern](https://completejavascript.com/js-pattern-4-pubsub-pattern)
 - [Method Chaining](https://completejavascript.com/tim-hieu-ki-thuat-method-chaining-co-ban)
 
-### Thuật toán
+### Lập trình JavaScript với FCC
 
 - [Thuật toán cơ bản](https://completejavascript.com/lap-trinh-javascript-voi-fcc-basic-algorithm-scripting)
 - [Thuật toán nâng cao](https://completejavascript.com/lap-trinh-javascript-voi-fcc-intermediate-algorithm-scripting)
-
-### Tutorials
-
 - [Tribute Page](https://completejavascript.com/lap-trinh-javascript-voi-fcc-build-a-tribute-page)
 - [Portfolio cá nhân](https://completejavascript.com/lap-trinh-javascript-voi-fcc-personal-portfolio)
 - [Random Quote Machine](https://completejavascript.com/lap-trinh-javascript-voi-fcc-random-quote-machine)
 - [Ứng dụng thời tiết](https://completejavascript.com/lap-trinh-javascript-voi-fcc-local-weather)
 - [Wikipedia Viewer](https://completejavascript.com/lap-trinh-javascript-voi-fcc-wikipedia-viewer)
 - [Twitch TV client](https://completejavascript.com/lap-trinh-javascript-voi-fcc-twitch-tv-json-api)
+
+### Tutorials
+
 - [Mustache Template với jQuery](https://completejavascript.com/mustache-template-voi-jquery)
 - [Smooth Scrolling với jQuery](https://completejavascript.com/smooth-scrolling-trang-web-voi-jquery)
 - [Triển khai Lazy Loading Image với ES6 và CSS](https://completejavascript.com/trien-khai-lazy-loading-image-voi-es6-va-css)
 - [Menu Responsive](https://completejavascript.com/thiet-ke-website-responsive-voi-css-menu)
 - [Lấy vị trí với Geolocation API và ipinfo.io](https://completejavascript.com/hai-cach-lay-vi-tri-nguoi-dung)
-
-### Một số bài viết hữu ích khác
-
 - [Gửi email bằng HTML và Formspree.io](https://completejavascript.com/gui-mail-bang-html-va-formspree-io)
 - [Dark theme với CSS variable](https://completejavascript.com/tao-dark-theme-voi-css-variable)
 - [Tối ưu FontAwesome với IcoMoon](https://completejavascript.com/toi-uu-font-awesome-voi-icomoon)

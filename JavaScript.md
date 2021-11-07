@@ -11,21 +11,21 @@ Phần này bao gồm tất cả những thành phần liên quan đến ngôn n
 
 ### Kiến thức tổng quan
 
-- [JavaScript là gì?](https://completejavascript.com/javascript-la-gi)
-- [IDE là gì?](https://completejavascript.com/ide-la-gi)
-- [Dev Tools là gì?](https://completejavascript.com/dev-tools-la-gi)
+- [JavaScript là gì?](/javascript-la-gi)
+- [IDE là gì?](/ide-la-gi)
+- [Dev Tools là gì?](/dev-tools-la-gi)
 
 ### JavaScript cơ bản
 
 - [Chương trình đầu tiên](https://completejavascript.com/chuong-trinh-javascript-dau-tien)
-- [Câu lệnh và chú thích code](https://completejavascript.com/cau-lenh-trong-javascript)
+- [Câu lệnh và chú thích code trong JS](https://completejavascript.com/cau-lenh-trong-javascript)
 - [Use strict trong JS](https://completejavascript.com/use-strict-trong-js)
-- [Biến là gì?](https://completejavascript.com/bien-la-gi-bien-trong-javascript)
-- [Hằng là gì?](https://completejavascript.com/hang-la-gi-hang-trong-javascript)
-- [Giá trị, kiểu dữ liệu (number)](https://completejavascript.com/values-types-va-operators-trong-javascript-phan-1)
-- [Kiểu dữ liệu (string, boolean) và các toán tử](https://completejavascript.com/values-types-va-operators-trong-javascript-phan-2)
+- [Biến là gì? Biến trong JS](https://completejavascript.com/bien-la-gi-bien-trong-javascript)
+- [Hằng là gì? Hằng trong JS](https://completejavascript.com/hang-la-gi-hang-trong-javascript)
+- [Các kiểu dữ liệu trong JavaScript](https://completejavascript.com/kieu-du-lieu-trong-javascript)
+- [Toán tử là gì? Toán tử trong JS](https://completejavascript.com/toan-tu-la-gi-toan-tu-trong-javascript)
 - [Biểu thức, điều kiện rẽ nhánh, vòng lặp](https://completejavascript.com/cau-truc-chuong-trinh-trong-javascript)
-- [Cơ bản về hàm - functions](https://completejavascript.com/tim-hieu-function-javascript)
+- [Cơ bản về hàm trong JavaScript](https://completejavascript.com/tim-hieu-function-javascript)
 - [Một số lỗi ở Strict mode](https://completejavascript.com/mot-so-loi-khi-su-dung-strict-mode-javascript)
 - [Phân biệt var và let](https://completejavascript.com/phan-biet-var-va-let-trong-javascript)
 - [Hằng số trong ES5 và ES6](https://completejavascript.com/cach-su-dung-hang-so-trong-es5-va-es6)
@@ -165,7 +165,7 @@ Phần này bao gồm những thủ thuật, tips & tricks, design pattern, nh�
 
 - [Mustache Template với jQuery](https://completejavascript.com/mustache-template-voi-jquery)
 - [Smooth Scrolling với jQuery](https://completejavascript.com/smooth-scrolling-trang-web-voi-jquery)
-- [Triển khai Lazy Loading Image với ES6 và CSS](https://completejavascript.com/trien-khai-lazy-loading-image-voi-es6-va-css)
+- [Lazy Loading Image với ES6 và CSS](https://completejavascript.com/trien-khai-lazy-loading-image-voi-es6-va-css)
 - [Menu Responsive](https://completejavascript.com/thiet-ke-website-responsive-voi-css-menu)
 - [Lấy vị trí với Geolocation API và ipinfo.io](https://completejavascript.com/hai-cach-lay-vi-tri-nguoi-dung)
 - [Gửi email bằng HTML và Formspree.io](https://completejavascript.com/gui-mail-bang-html-va-formspree-io)

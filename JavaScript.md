@@ -1,9 +1,7 @@
-<p class="container">
 Tổng hợp tất cả những kiến thức liên quan đến ngôn ngữ lập trình JavaScript từ cơ bản (biến, kiểu dữ liệu, array, object, hàm,...) đến nâng cao (lập trình hướng đối tượng, design pattern, cách giao tiếp với server...), cách JavaScript làm việc với trình duyệt, web API và một số ví dụ thực tế...
-</p>
 
 <div class="section-wrapper">
-<section class="container">
+<section>
 
 ## Ngôn ngữ lập trình JavaScript
 
@@ -11,9 +9,9 @@ Phần này bao gồm tất cả những thành phần liên quan đến ngôn n
 
 ### Kiến thức tổng quan
 
-- [JavaScript là gì?](https://completejavascript.com/javascript-la-gi)
-- [IDE là gì?](https://completejavascript.com/ide-la-gi)
-- [Dev Tools là gì?](https://completejavascript.com/dev-tools-la-gi)
+- [JavaScript là gì?](/javascript-la-gi)
+- [IDE là gì?](/ide-la-gi)
+- [Dev Tools là gì?](/dev-tools-la-gi)
 
 ### JavaScript cơ bản
 
@@ -23,6 +21,7 @@ Phần này bao gồm tất cả những thành phần liên quan đến ngôn n
 - [Biến là gì? Biến trong JS](https://completejavascript.com/bien-la-gi-bien-trong-javascript)
 - [Hằng là gì? Hằng trong JS](https://completejavascript.com/hang-la-gi-hang-trong-javascript)
 - [Các kiểu dữ liệu trong JavaScript](https://completejavascript.com/kieu-du-lieu-trong-javascript)
+- [Chuyển đổi kiểu dữ liệu trong JS](https://completejavascript.com/chuyen-doi-kieu-du-lieu-trong-javascript)
 - [Toán tử là gì? Toán tử trong JS](https://completejavascript.com/toan-tu-la-gi-toan-tu-trong-javascript)
 - [Toán tử so sánh trong JavaScript](https://completejavascript.com/toan-tu-so-sanh-trong-javascript)
 - [Toán tử logic trong JavaScript](https://completejavascript.com/toan-tu-logic-trong-javascript)
@@ -31,12 +30,11 @@ Phần này bao gồm tất cả những thành phần liên quan đến ngôn n
 - [Một số lỗi ở Strict mode](https://completejavascript.com/mot-so-loi-khi-su-dung-strict-mode-javascript)
 - [Phân biệt var và let](https://completejavascript.com/phan-biet-var-va-let-trong-javascript)
 - [Hằng số trong ES5 và ES6](https://completejavascript.com/cach-su-dung-hang-so-trong-es5-va-es6)
-- [ES6 template string](https://completejavascript.com/su-dung-es6-template-string-co-gi-hay)
-- [Destructuring Assignment](https://completejavascript.com/destructuring-assignment-trong-javascript)
-- [Tagged template ES6](https://completejavascript.com/tagged-template-es6-la-gi)
 
 ### Các kiểu dữ liệu
 
+- [ES6 template string](https://completejavascript.com/su-dung-es6-template-string-co-gi-hay)
+- [Tagged template ES6](https://completejavascript.com/tagged-template-es6-la-gi)
 - [Arrays](https://completejavascript.com/javascript-array-co-ban)
 - [Sắp xếp mảng](https://completejavascript.com/array-sorting-van-de-muon-thuo)
 - [Sắp xếp mảng Tiếng Việt](https://completejavascript.com/sap-xep-tieng-viet-javascript)
@@ -45,6 +43,7 @@ Phần này bao gồm tất cả những thành phần liên quan đến ngôn n
 - [JSON](https://completejavascript.com/tim-hieu-ve-json-trong-javascript)
 - [Kiểm tra empty object](https://completejavascript.com/kiem-tra-empty-object-trong-javascript)
 - [Immutable object - đối tượng bất biến](https://completejavascript.com/2-cach-tao-immutable-object-javascript)
+- [Destructuring Assignment](https://completejavascript.com/destructuring-assignment-trong-javascript)
 - [Set](https://completejavascript.com/ban-biet-gi-ve-set-trong-javascript)
 - [Map](https://completejavascript.com/map-trong-javascript-thi-sao)
 - [So sánh Map và Object](https://completejavascript.com/so-sanh-map-voi-object-trong-javascript)
@@ -87,7 +86,7 @@ Phần này bao gồm tất cả những thành phần liên quan đến ngôn n
 </div>
 
 <div class="section-wrapper below">
-<section class="container">
+<section>
 
 ## JavaScript với trình duyệt
 
@@ -121,7 +120,7 @@ Phần này bao gồm những bài viết về cách JavaScript làm việc vớ
 </div>
 
 <div class="section-wrapper below">
-<section class="container">
+<section>
 
 ## Một số kiến thức khác về JavaScript
 

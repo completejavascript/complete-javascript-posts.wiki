@@ -9,9 +9,9 @@ Phần này bao gồm tất cả những thành phần liên quan đến ngôn n
 
 ### Kiến thức tổng quan
 
-- [JavaScript là gì?](/javascript-la-gi)
-- [IDE là gì?](/ide-la-gi)
-- [Dev Tools là gì?](/dev-tools-la-gi)
+- [JavaScript là gì?](https://completejavascript.com/javascript-la-gi)
+- [IDE là gì?](https://completejavascript.com/ide-la-gi)
+- [Dev Tools là gì?](https://completejavascript.com/dev-tools-la-gi)
 
 ### JavaScript cơ bản
 
@@ -25,7 +25,8 @@ Phần này bao gồm tất cả những thành phần liên quan đến ngôn n
 - [Toán tử là gì? Toán tử trong JS](https://completejavascript.com/toan-tu-la-gi-toan-tu-trong-javascript)
 - [Toán tử so sánh trong JavaScript](https://completejavascript.com/toan-tu-so-sanh-trong-javascript)
 - [Toán tử logic trong JavaScript](https://completejavascript.com/toan-tu-logic-trong-javascript)
-- [Biểu thức, điều kiện rẽ nhánh, vòng lặp](https://completejavascript.com/cau-truc-chuong-trinh-trong-javascript)
+- [Cấu trúc rẽ nhánh trong JS](https://completejavascript.com/cau-truc-re-nhanh-trong-javascript)
+- [Biểu thức, switch, vòng lặp](https://completejavascript.com/cau-truc-chuong-trinh-trong-javascript)
 - [Cơ bản về hàm trong JavaScript](https://completejavascript.com/tim-hieu-function-javascript)
 - [Một số lỗi ở Strict mode](https://completejavascript.com/mot-so-loi-khi-su-dung-strict-mode-javascript)
 - [Phân biệt var và let](https://completejavascript.com/phan-biet-var-va-let-trong-javascript)

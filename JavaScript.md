@@ -35,6 +35,14 @@ Phần này bao gồm tất cả những thành phần liên quan đến ngôn n
 - [Arrow function là gì? Arrow function trong JS](https://completejavascript.com/arrow-function-la-gi-arrow-function-trong-js/)
 - [Phân biệt var và let](https://completejavascript.com/phan-biet-var-va-let-trong-javascript/)
 
+### Đối tượng (object)
+
+- [Object là gì? Object trong JavaScript](https://completejavascript.com/object-la-gi-object-trong-javascript/)
+- [So sánh hai object trong JS](https://completejavascript.com/so-sanh-object-trong-javascript/)
+- [Copy object trong JavaScript](https://completejavascript.com/copy-object-trong-javascript/)
+- [Immutable object - đối tượng bất biến](https://completejavascript.com/2-cach-tao-immutable-object-javascript/)
+- [Symbol](https://completejavascript.com/tim-hieu-ve-symbol-trong-javascript/)
+
 ### Các kiểu dữ liệu
 
 - [ES6 template string](https://completejavascript.com/su-dung-es6-template-string-co-gi-hay/)
@@ -43,17 +51,14 @@ Phần này bao gồm tất cả những thành phần liên quan đến ngôn n
 - [Sắp xếp mảng](https://completejavascript.com/array-sorting-van-de-muon-thuo/)
 - [Sắp xếp mảng Tiếng Việt](https://completejavascript.com/sap-xep-tieng-viet-javascript/)
 - [forEach và các phương thức duyệt mảng](https://completejavascript.com/javascript-foreach-la-cai-quai-gi/)
-- [Objects](https://completejavascript.com/javascript-object-last-but-not-least/)
-- [JSON](https://completejavascript.com/tim-hieu-ve-json-trong-javascript/)
-- [Kiểm tra empty object](https://completejavascript.com/kiem-tra-empty-object-trong-javascript/)
-- [Immutable object - đối tượng bất biến](https://completejavascript.com/2-cach-tao-immutable-object-javascript/)
 - [Destructuring Assignment](https://completejavascript.com/destructuring-assignment-trong-javascript/)
 - [Set](https://completejavascript.com/ban-biet-gi-ve-set-trong-javascript/)
 - [Map](https://completejavascript.com/map-trong-javascript-thi-sao/)
 - [So sánh Map và Object](https://completejavascript.com/so-sanh-map-voi-object-trong-javascript/)
-- [Symbol](https://completejavascript.com/tim-hieu-ve-symbol-trong-javascript/)
 - [Ứng dụng reduce trong mảng](https://completejavascript.com/ung-dung-cua-reduce-javascript/)
 - [Hằng số trong ES5 và ES6](https://completejavascript.com/cach-su-dung-hang-so-trong-es5-va-es6/)
+- [JSON](https://completejavascript.com/tim-hieu-ve-json-trong-javascript/)
+- [Kiểm tra empty object](https://completejavascript.com/kiem-tra-empty-object-trong-javascript/)
 
 ### Lập trình hướng đối tượng
 

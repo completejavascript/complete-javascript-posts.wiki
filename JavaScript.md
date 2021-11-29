@@ -40,6 +40,9 @@ Phần này bao gồm tất cả những thành phần liên quan đến ngôn n
 - [Object là gì? Object trong JavaScript](https://completejavascript.com/object-la-gi-object-trong-javascript/)
 - [So sánh hai object trong JS](https://completejavascript.com/so-sanh-object-trong-javascript/)
 - [Copy object trong JavaScript](https://completejavascript.com/copy-object-trong-javascript/)
+- [Garbage collection trong JavaScript](https://completejavascript.com/garbage-collection-trong-javascript/)
+- [Phương thức của Object và this trong JavaScript](https://completejavascript.com/phuong-thuc-object-va-this-trong-javascript/)
+- [Khởi tạo object với new trong JavaScript](https://completejavascript.com/khoi-tao-object-new-trong-javascript/)
 - [Immutable object - đối tượng bất biến](https://completejavascript.com/2-cach-tao-immutable-object-javascript/)
 - [Symbol](https://completejavascript.com/tim-hieu-ve-symbol-trong-javascript/)
 

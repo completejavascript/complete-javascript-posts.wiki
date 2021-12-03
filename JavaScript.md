@@ -44,7 +44,9 @@ Phần này bao gồm tất cả những thành phần liên quan đến ngôn n
 - [Phương thức của Object và this trong JavaScript](https://completejavascript.com/phuong-thuc-object-va-this-trong-javascript/)
 - [Khởi tạo object với new trong JavaScript](https://completejavascript.com/khoi-tao-object-new-trong-javascript/)
 - [Immutable object - đối tượng bất biến](https://completejavascript.com/2-cach-tao-immutable-object-javascript/)
-- [Symbol](https://completejavascript.com/tim-hieu-ve-symbol-trong-javascript/)
+- [Optional chaining trong JavaScript](https://completejavascript.com/optional-chaining-trong-javascript/)
+- [Symbol trong JavaScript](https://completejavascript.com/tim-hieu-ve-symbol-trong-javascript/)
+- [Chuyển đổi object về kiểu nguyên thủy](https://completejavascript.com/chuyen-object-ve-kieu-nguyen-thuy/)
 
 ### Các kiểu dữ liệu
 

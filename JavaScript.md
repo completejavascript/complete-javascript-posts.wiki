@@ -184,6 +184,7 @@ Phần này bao gồm những thủ thuật, tips & tricks, design pattern, nh�
 ### Tutorials
 
 - [Mustache Template với jQuery](https://completejavascript.com/mustache-template-voi-jquery/)
+- [HTML template với template string](https://completejavascript.com/html-template-voi-template-string/)
 - [Smooth Scrolling với jQuery](https://completejavascript.com/smooth-scrolling-trang-web-voi-jquery/)
 - [Lazy Loading Image với ES6 và CSS](https://completejavascript.com/trien-khai-lazy-loading-image-voi-es6-va-css/)
 - [Menu Responsive](https://completejavascript.com/thiet-ke-website-responsive-voi-css-menu/)

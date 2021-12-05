@@ -50,19 +50,22 @@ Phần này bao gồm tất cả những thành phần liên quan đến ngôn n
 
 ### Các kiểu dữ liệu
 
+- [Phương thức của kiểu nguyên thủy](https://completejavascript.com/phuong-thuc-cua-kieu-nguyen-thuy/)
+- [Kiểu dữ liệu number trong JavaScript](https://completejavascript.com/kieu-du-lieu-number-trong-javascript/)
+- [Kiểu dữ liệu string trong JavaScript](https://completejavascript.com/kieu-du-lieu-string-trong-javascript/)
 - [ES6 template string](https://completejavascript.com/su-dung-es6-template-string-co-gi-hay/)
 - [Tagged template ES6](https://completejavascript.com/tagged-template-es6-la-gi/)
-- [Arrays](https://completejavascript.com/javascript-array-co-ban/)
+- [JavaScript array cơ bản](https://completejavascript.com/javascript-array-co-ban/)
 - [Sắp xếp mảng](https://completejavascript.com/array-sorting-van-de-muon-thuo/)
 - [Sắp xếp mảng Tiếng Việt](https://completejavascript.com/sap-xep-tieng-viet-javascript/)
 - [forEach và các phương thức duyệt mảng](https://completejavascript.com/javascript-foreach-la-cai-quai-gi/)
 - [Destructuring Assignment](https://completejavascript.com/destructuring-assignment-trong-javascript/)
-- [Set](https://completejavascript.com/ban-biet-gi-ve-set-trong-javascript/)
-- [Map](https://completejavascript.com/map-trong-javascript-thi-sao/)
+- [Set trong JavaScript](https://completejavascript.com/ban-biet-gi-ve-set-trong-javascript/)
+- [Map trong JavaScript](https://completejavascript.com/map-trong-javascript-thi-sao/)
 - [So sánh Map và Object](https://completejavascript.com/so-sanh-map-voi-object-trong-javascript/)
 - [Ứng dụng reduce trong mảng](https://completejavascript.com/ung-dung-cua-reduce-javascript/)
 - [Hằng số trong ES5 và ES6](https://completejavascript.com/cach-su-dung-hang-so-trong-es5-va-es6/)
-- [JSON](https://completejavascript.com/tim-hieu-ve-json-trong-javascript/)
+- [JSON trong JavaScript](https://completejavascript.com/tim-hieu-ve-json-trong-javascript/)
 - [Kiểm tra empty object](https://completejavascript.com/kiem-tra-empty-object-trong-javascript/)
 
 ### Lập trình hướng đối tượng

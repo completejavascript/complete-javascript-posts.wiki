@@ -64,6 +64,8 @@ Phần này bao gồm tất cả những thành phần liên quan đến ngôn n
 - [Map trong JavaScript](https://completejavascript.com/map-trong-javascript-thi-sao/)
 - [So sánh Map và Object](https://completejavascript.com/so-sanh-map-voi-object-trong-javascript/)
 - [Set trong JavaScript](https://completejavascript.com/ban-biet-gi-ve-set-trong-javascript/)
+- [Weakmap trong JavaScript](https://completejavascript.com/weakmap-trong-javascript/)
+- [Weakset trong JavaScript](https://completejavascript.com/weakset-trong-javascript/)
 - [Destructuring Assignment](https://completejavascript.com/destructuring-assignment-trong-javascript/)
 - [Ứng dụng reduce trong mảng](https://completejavascript.com/ung-dung-cua-reduce-javascript/)
 - [Hằng số trong ES5 và ES6](https://completejavascript.com/cach-su-dung-hang-so-trong-es5-va-es6/)

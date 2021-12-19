@@ -67,9 +67,9 @@ Phần này bao gồm tất cả những thành phần liên quan đến ngôn n
 - [Weakmap trong JavaScript](https://completejavascript.com/weakmap-trong-javascript/)
 - [Weakset trong JavaScript](https://completejavascript.com/weakset-trong-javascript/)
 - [Destructuring Assignment](https://completejavascript.com/destructuring-assignment-trong-javascript/)
-- [Ứng dụng reduce trong mảng](https://completejavascript.com/ung-dung-cua-reduce-javascript/)
-- [Hằng số trong ES5 và ES6](https://completejavascript.com/cach-su-dung-hang-so-trong-es5-va-es6/)
+- [Đối tượng Date trong JavaScript](https://completejavascript.com/doi-tuong-date-trong-javascript/)
 - [JSON trong JavaScript](https://completejavascript.com/tim-hieu-ve-json-trong-javascript/)
+- [Ứng dụng reduce trong mảng](https://completejavascript.com/ung-dung-cua-reduce-javascript/)
 - [Kiểm tra empty object](https://completejavascript.com/kiem-tra-empty-object-trong-javascript/)
 
 ### Lập trình hướng đối tượng

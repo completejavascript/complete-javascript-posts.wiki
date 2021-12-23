@@ -33,7 +33,6 @@ Phần này bao gồm tất cả những thành phần liên quan đến ngôn n
 - [Hàm là gì? Hàm trong JavaScript](https://completejavascript.com/ham-la-gi-ham-trong-javascript/)
 - [Function expression trong JavaScript](https://completejavascript.com/function-expression-trong-javascript/)
 - [Arrow function là gì? Arrow function trong JS](https://completejavascript.com/arrow-function-la-gi-arrow-function-trong-js/)
-- [Phân biệt var và let](https://completejavascript.com/phan-biet-var-va-let-trong-javascript/)
 
 ### Đối tượng (object)
 
@@ -70,20 +69,18 @@ Phần này bao gồm tất cả những thành phần liên quan đến ngôn n
 - [Đối tượng Date trong JavaScript](https://completejavascript.com/doi-tuong-date-trong-javascript/)
 - [JSON trong JavaScript](https://completejavascript.com/tim-hieu-ve-json-trong-javascript/)
 - [Ứng dụng reduce trong mảng](https://completejavascript.com/ung-dung-cua-reduce-javascript/)
-- [Kiểm tra empty object](https://completejavascript.com/kiem-tra-empty-object-trong-javascript/)
+
+### Kiến thức nâng cao về hàm
+
+- [Hàm đệ quy trong JavaScript](https://completejavascript.com/ham-de-quy-trong-javascript/)
+- [Dấu ba chấm trong JavaScript](https://completejavascript.com/dau-ba-cham-trong-javascript/)
+- [Closures](https://completejavascript.com/tim-hieu-javascript-closures/)
 
 ### Lập trình hướng đối tượng
 
 - [Hướng đối tượng hay dựa trên đối tượng?](https://completejavascript.com/lap-trinh-huong-doi-tuong-voi-javascript/)
 - [Các khía cạnh lập trình hướng đối tượng](https://completejavascript.com/cac-khia-canh-lap-trinh-huong-doi-tuong-trong-javascript/)
 - [Các cách kế thừa cơ bản](https://completejavascript.com/ke-thua-co-ban-trong-javascript/)
-
-### Kiến thức nâng cao về hàm
-
-- [Bắt buộc truyền tham số vào hàm](https://completejavascript.com/lam-sao-bat-buoc-truyen-tham-so-vao-ham/)
-- [Phân biệt call, apply và bind](https://completejavascript.com/phan-biet-call-apply-va-bind-trong-javascript/)
-- [Closures](https://completejavascript.com/tim-hieu-javascript-closures/)
-- [Phân biệt arrow function và function](https://completejavascript.com/phan-biet-arrow-function-va-function-trong-javascript/)
 
 ### Callback, Promise, async/await
 

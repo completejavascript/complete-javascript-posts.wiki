@@ -74,7 +74,9 @@ Phần này bao gồm tất cả những thành phần liên quan đến ngôn n
 
 - [Hàm đệ quy trong JavaScript](https://completejavascript.com/ham-de-quy-trong-javascript/)
 - [Dấu ba chấm trong JavaScript](https://completejavascript.com/dau-ba-cham-trong-javascript/)
-- [Closures](https://completejavascript.com/tim-hieu-javascript-closures/)
+- [Closure là gì? Tìm hiểu closure trong JS](https://completejavascript.com/tim-hieu-javascript-closures/)
+- [Var trong JS và cách sử dụng IIFE](https://completejavascript.com/var-trong-javascript-va-cach-su-dung-iife/)
+- [Đối tượng global trong JavaScript](https://completejavascript.com/doi-tuong-global-trong-javascript/)
 
 ### Lập trình hướng đối tượng
 

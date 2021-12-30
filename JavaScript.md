@@ -77,6 +77,9 @@ Phần này bao gồm tất cả những thành phần liên quan đến ngôn n
 - [Closure là gì? Tìm hiểu closure trong JS](https://completejavascript.com/tim-hieu-javascript-closures/)
 - [Var trong JS và cách sử dụng IIFE](https://completejavascript.com/var-trong-javascript-va-cach-su-dung-iife/)
 - [Đối tượng global trong JavaScript](https://completejavascript.com/doi-tuong-global-trong-javascript/)
+- [Function object trong JavaScript](https://completejavascript.com/function-object-trong-javascript/)
+- [Cú pháp new Function trong JavaScript](https://completejavascript.com/cu-phap-new-function-trong-javascript/)
+- [Hàm setTimeout trong JavaScript](https://completejavascript.com/ham-settimeout-trong-javascript/)
 
 ### Lập trình hướng đối tượng
 

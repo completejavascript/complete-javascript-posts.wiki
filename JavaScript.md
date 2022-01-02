@@ -80,6 +80,8 @@ Phần này bao gồm tất cả những thành phần liên quan đến ngôn n
 - [Function object trong JavaScript](https://completejavascript.com/function-object-trong-javascript/)
 - [Cú pháp new Function trong JavaScript](https://completejavascript.com/cu-phap-new-function-trong-javascript/)
 - [Hàm setTimeout trong JavaScript](https://completejavascript.com/ham-settimeout-trong-javascript/)
+- [Decorator, forwarding của hàm trong JS](https://completejavascript.com/decorator-forwarding-ham-trong-javascript/)
+- [Function binding trong JavaScript](https://completejavascript.com/function-binding-trong-javascript/)
 
 ### Lập trình hướng đối tượng
 

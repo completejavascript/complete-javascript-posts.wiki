@@ -68,7 +68,6 @@ Phần này bao gồm tất cả những thành phần liên quan đến ngôn n
 - [Destructuring Assignment](https://completejavascript.com/destructuring-assignment-trong-javascript/)
 - [Đối tượng Date trong JavaScript](https://completejavascript.com/doi-tuong-date-trong-javascript/)
 - [JSON trong JavaScript](https://completejavascript.com/tim-hieu-ve-json-trong-javascript/)
-- [Writable, enumerable, configurable của object](https://completejavascript.com/writable-enumerable-configurable-object-trong-javascript/)
 - [Ứng dụng reduce trong mảng](https://completejavascript.com/ung-dung-cua-reduce-javascript/)
 
 ### Kiến thức nâng cao về hàm
@@ -83,6 +82,11 @@ Phần này bao gồm tất cả những thành phần liên quan đến ngôn n
 - [Hàm setTimeout trong JavaScript](https://completejavascript.com/ham-settimeout-trong-javascript/)
 - [Decorator, forwarding của hàm trong JS](https://completejavascript.com/decorator-forwarding-ham-trong-javascript/)
 - [Function binding trong JavaScript](https://completejavascript.com/function-binding-trong-javascript/)
+
+### Các cờ và cấu hình thuộc tính object
+
+- [Writable, enumerable, configurable của object](https://completejavascript.com/writable-enumerable-configurable-object-trong-javascript/)
+- [Getter và setter trong JavaScript](https://completejavascript.com/getter-va-setter-trong-javascript/)
 
 ### Lập trình hướng đối tượng
 

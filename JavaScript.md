@@ -88,11 +88,9 @@ Phần này bao gồm tất cả những thành phần liên quan đến ngôn n
 - [Writable, enumerable, configurable của object](https://completejavascript.com/writable-enumerable-configurable-object-trong-javascript/)
 - [Getter và setter trong JavaScript](https://completejavascript.com/getter-va-setter-trong-javascript/)
 
-### Lập trình hướng đối tượng
+### Prototype và kế thừa prototype
 
-- [Hướng đối tượng hay dựa trên đối tượng?](https://completejavascript.com/lap-trinh-huong-doi-tuong-voi-javascript/)
-- [Các khía cạnh lập trình hướng đối tượng](https://completejavascript.com/cac-khia-canh-lap-trinh-huong-doi-tuong-trong-javascript/)
-- [Các cách kế thừa cơ bản](https://completejavascript.com/ke-thua-co-ban-trong-javascript/)
+- [Prototype là gì? Prototype trong JavaScript](https://completejavascript.com/prototype-la-gi-prototype-trong-javascript/)
 
 ### Callback, Promise, async/await
 

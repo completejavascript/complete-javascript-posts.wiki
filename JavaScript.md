@@ -93,6 +93,7 @@ Phần này bao gồm tất cả những thành phần liên quan đến ngôn n
 - [Prototype là gì? Prototype trong JavaScript](https://completejavascript.com/prototype-la-gi-prototype-trong-javascript/)
 - [F.prototype - Prototype của hàm trong JavaScript](https://completejavascript.com/f-prototype-prototype-ham-trong-javascript/)
 - [Native prototypes trong JavaScript](https://completejavascript.com/native-prototypes-trong-javascript/)
+- [Các phương thức với prototype trong JavaScript](https://completejavascript.com/phuong-thuc-voi-prototype-trong-javascript/)
 
 ### Callback, Promise, async/await
 

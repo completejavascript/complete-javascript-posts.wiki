@@ -102,6 +102,8 @@ Phần này bao gồm tất cả những thành phần liên quan đến ngôn n
 - [Thuộc tính và phương thức static của class trong JS](https://completejavascript.com/thuoc-tinh-phuong-thuc-static-class-trong-javascript/)
 - [Thuộc tính và phương thức private của class trong JS](https://completejavascript.com/thuoc-tinh-phuong-thuc-private-class-trong-javascript/)
 - [Kế thừa built-in class trong JavaScript](https://completejavascript.com/ke-thua-built-in-class-trong-javascript/)
+- [Kiểm tra lớp với toán tử instanceof](https://completejavascript.com/kiem-tra-lop-toan-tu-instanceof-trong-javascript/)
+- [Kĩ thuật mixin trong JavaScript](https://completejavascript.com/ky-thuat-mixin-trong-javascript/)
 
 ### Callback, Promise, async/await
 

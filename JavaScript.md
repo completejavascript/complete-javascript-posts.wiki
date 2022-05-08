@@ -105,10 +105,20 @@ Phần này bao gồm tất cả những thành phần liên quan đến ngôn n
 - [Kiểm tra lớp với toán tử instanceof](https://completejavascript.com/kiem-tra-lop-toan-tu-instanceof-trong-javascript/)
 - [Kĩ thuật mixin trong JavaScript](https://completejavascript.com/ky-thuat-mixin-trong-javascript/)
 
+### Quản lý lỗi
+
+- [Quản lý lỗi với try...catch trong JS](https://completejavascript.com/quan-ly-loi-voi-try-catch-trong-javascript/)
+- [Tùy biến và mở rộng đối tượng Error trong JS](https://completejavascript.com/tuy-bien-mo-rong-doi-tuong-error/)
+
 ### Callback, Promise, async/await
 
 - [Bất đồng bộ với callback, promise, async/await](https://completejavascript.com/xu-ly-bat-dong-bo-callback-promise-async-await/)
+- [Callback là gì? Callback trong JavaScript](https://completejavascript.com/callback-la-gi-callback-trong-javascript/)
+- [Promise là gì? Promise trong JavaScript](https://completejavascript.com/promise-la-gi-promise-trong-javascript/)
+- [Chuỗi promise trong JavaScript](https://completejavascript.com/chuoi-promise-trong-javascript/)
 - [Kết thúc Promise chaining](https://completejavascript.com/ket-thuc-som-promise-chaining-trong-javascript/)
+- [Xử lý lỗi với promise trong JavaScript](https://completejavascript.com/xu-ly-loi-voi-promise-trong-javascript/)
+- [Các promise API trong JavaScript](https://completejavascript.com/promise-api-trong-javascript/)
 - [Bất đồng bộ song song hay tuần tự?](https://completejavascript.com/xu-ly-bat-dong-bo-song-song-tuan-tu/)
 
 ### ES6 Modules

@@ -119,6 +119,9 @@ Phần này bao gồm tất cả những thành phần liên quan đến ngôn n
 - [Kết thúc Promise chaining](https://completejavascript.com/ket-thuc-som-promise-chaining-trong-javascript/)
 - [Xử lý lỗi với promise trong JavaScript](https://completejavascript.com/xu-ly-loi-voi-promise-trong-javascript/)
 - [Các promise API trong JavaScript](https://completejavascript.com/promise-api-trong-javascript/)
+- [Chuyển callback thành promise trong JS](https://completejavascript.com/chuyen-callback-thanh-promise-trong-javascript/)
+- [Microtasks là gì? Microtasks trong JS](https://completejavascript.com/microtasks-la-gi-microtasks-trong-javascript/)
+- [Async/await là gì? Async/await trong JS](https://completejavascript.com/async-await-la-gi-async-await-trong-javascript/)
 - [Bất đồng bộ song song hay tuần tự?](https://completejavascript.com/xu-ly-bat-dong-bo-song-song-tuan-tu/)
 
 ### ES6 Modules
